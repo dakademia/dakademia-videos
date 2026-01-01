@@ -1,0 +1,24 @@
+{
+ "object": "כיסאות עץ קטנים צבועים בכחול, ועליהם דובי בד צהוב חרדל",
+ "fps": 24,
+ "size": [720, 1280],
+ "samples": 6,
+ "seed": 1,
+ "printed_words": 0,
+ "question": {
+  "lines": ["נשאר כיסא", "ריק?"],
+  "plane": {"o": [8.2, 5.3, 5.0], "u": [1, 0, 0], "v": [0, 0, 1]},
+  "size": 1.05,
+  "col": "cream",
+  "gap": 1.2,
+  "until": "but:0-0.25",
+  "back": 0.6
+ },
+ "captions": {
+  "hide": ["hook", "le", "ge", "form"],
+  "until": "END-0.75",
+  "max_words": 2,
+  "edit": {"data:4-6": "", "ask:7-8": ""}
+ },
+ "music": {"key": 2, "seed": 9, "quiet": [["trap:3", "but:3"]], "bright": [["rule", "le"]], "level": -17}
+}
