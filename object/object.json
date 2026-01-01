@@ -1,0 +1,27 @@
+{
+ "object": "קופסת פיצה לבנה, קופסת נעליים כחולה וקרטון חום גדול שמנסות להיכנס זו לתוך זו על רצפת פרקט",
+ "fps": 24,
+ "size": [720, 1280],
+ "samples": 6,
+ "seed": 1,
+ "printed_words": 0,
+ "question": {
+  "lines": ["איזו נכנסת", "לכל האחרות?"],
+  "plane": {"o": [0, -0.04, 1.5], "u": [1, 0, 0], "v": [0, 0, 1], "on": "flap"},
+  "size": 0.62,
+  "col": "dark",
+  "gap": 1.2,
+  "until": "hook:-1:end",
+  "back": 0.5
+ },
+ "captions": {
+  "hide": ["hook", "rule", "both", "first", "always", "stop", "max", "ask", "member"],
+  "max_words": 3,
+  "y": 1535,
+  "max_width": 780,
+  "size": 88,
+  "until": "END-0.08",
+  "edit": {"same:11-12": ""}
+ },
+ "music": {"key": 5, "seed": 13, "quiet": [["rule", "rule:3:end"]], "bright": [["max", "ask"]], "level": -19}
+}
