@@ -1,0 +1,58 @@
+{
+ "object": "פתקים דביקים מנייר צהובים וכחולים על קיר כהה ומדף עץ אלון",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "samples": 6,
+ "seed": 1,
+ "printed_words": 0,
+ "question": {
+  "lines": [
+   "ריבוע אחר",
+   "מאותם פתקים?"
+  ],
+  "size": 100,
+  "col": "cream",
+  "until": "side:0+0.05",
+  "back": 0.5,
+  "screen": [
+   540,
+   240
+  ],
+  "gap": 1.2
+ },
+ "captions": {
+  "hide": [
+   "hook",
+   "q",
+   "recap"
+  ],
+  "max_words": 3,
+  "size": 72,
+  "y": 1470,
+  "max_width": 740,
+  "until": "ask:5:end+0.1",
+  "edit": {
+   "ask:6-6": ""
+  }
+ },
+ "music": {
+  "key": 0,
+  "seed": 88,
+  "quiet": [
+   [
+    "trap:0",
+    "but:0"
+   ]
+  ],
+  "bright": [
+   [
+    "msg",
+    "range"
+   ]
+  ],
+  "level": -19
+ }
+}
