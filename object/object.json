@@ -1,0 +1,22 @@
+{
+ "object": "דסקיות עץ ממוספרות על שני לוחות אגוז",
+ "fps": 24,
+ "size": [720, 1280],
+ "samples": 6,
+ "seed": 1,
+ "printed_words": 0,
+ "question": {
+  "lines": ["אותה קבוצה?"],
+  "plane": {"o": [0, 2.75, 0.01], "u": [1, 0, 0], "v": [0, 1, 0]},
+  "size": 0.92,
+  "col": "cream",
+  "until": "trap:0+0.3",
+  "back": 0.55
+ },
+ "captions": {
+  "hide": ["hook"],
+  "until": "END-0.08",
+  "edit": {"comments:2-4": "ואלה, שוות?"}
+ },
+ "music": {"key": 0, "seed": 4, "quiet": [["tempt:3", "turn:1"]], "bright": [["answer", "break"]]}
+}
