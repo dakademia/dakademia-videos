@@ -1,0 +1,23 @@
+{
+ "object": "מגדל מחברות עבות בכריכת בד כחולה וחרדל, שמושכים ממנו את המחברות האמצעיות והעליונה נופלת על התחתונה",
+ "fps": 24,
+ "size": [720, 1280],
+ "samples": 6,
+ "seed": 1,
+ "printed_words": 0,
+ "question": {
+  "lines": ["״משותף״", "כמו ״אותו דבר״?"],
+  "plane": {"o": [0, 2.74, 4.594], "u": [1, 0, 0], "v": [0, 0.139, 0.990]},
+  "size": 0.52,
+  "col": "cream",
+  "until": "hook:-1:end+0.15",
+  "back": 0.55
+ },
+ "captions": {
+  "hide": ["hook", "who", "rule"],
+  "max_words": 2,
+  "until": "END-0.08",
+  "edit": {"comments:0-1": "בתגובות: האם", "comments:2-4": "", "comments:5-7": "הוא יחס שקילות?"}
+ },
+ "music": {"key": 0, "seed": 71, "quiet": [["trap", "but:3"]], "bright": [["rule", "answer"]], "level": -17}
+}
