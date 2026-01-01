@@ -1,0 +1,26 @@
+{
+ "object": "פלס מים של נגר מעץ כהה עם צינורית ירקרקה ובועה, מונח על ערימות של מדליות זהב וכסף במגשי עץ בהירים",
+ "fps": 24,
+ "size": [720, 1280],
+ "samples": 6,
+ "seed": 7,
+ "printed_words": 2,
+ "question": {
+  "lines": ["מי גבוהה יותר?"],
+  "screen": [540, 360],
+  "size": 104,
+  "col": "cream",
+  "until": "hook:-1:end",
+  "back": 0.9
+ },
+ "captions": {
+  "hide": ["hook", "dir"],
+  "edit": {"rule:8-11": ""},
+  "max_words": 2,
+  "size": 78,
+  "y": 1465,
+  "max_width": 760,
+  "until": "ask:10"
+ },
+ "music": {"key": 2, "seed": 14, "quiet": [["hook", "data:0"]], "bright": [["rule", "dir:-1:end"]], "level": -19}
+}
