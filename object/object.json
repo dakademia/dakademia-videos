@@ -1,0 +1,33 @@
+{
+ "object": "דגם של מסועי מזוודות: גלילי פלדה במסגרת עץ אלון, מכסה פח ושלוש מזוודות עור צבעוניות",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "samples": 6,
+ "seed": 1,
+ "printed_words": 0,
+ "question": {
+  "lines": [
+   "יתנגשו?"
+  ],
+  "screen": [
+   540,
+   420
+  ],
+  "size": 210,
+  "col": "cream",
+  "until": "hook:-1:end+0.55",
+  "back": 0.5
+ },
+ "captions": {
+  "max_words": 3,
+  "y": 1560
+ },
+ "music": {
+  "key": 2,
+  "seed": 814,
+  "level": -17
+ }
+}
