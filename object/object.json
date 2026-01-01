@@ -1,0 +1,71 @@
+{
+ "object": "שער קטן מאבני בנייה מאבן גיר בהירה עם שמות קורסים חרוטים, ואבן בסיס רחבה מאבן חול בצבע דבש, על לוח צפחה כהה עם כתב בגיר",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "samples": 6,
+ "seed": 1,
+ "printed_words": 3,
+ "question": {
+  "lines": [
+   "מי האיבר",
+   "הראשון?"
+  ],
+  "plane": {
+   "o": [
+    0,
+    -2.9,
+    0.01
+   ],
+   "u": [
+    1,
+    0,
+    0
+   ],
+   "v": [
+    0,
+    1,
+    0
+   ]
+  },
+  "size": 0.85,
+  "col": "cream",
+  "until": "hook:-1:end+0.6",
+  "back": 4.7
+ },
+ "captions": {
+  "hide": [
+   "hook"
+  ],
+  "until": "END-0.08",
+  "max_words": 2,
+  "size": 74,
+  "y": 1500,
+  "edit": {
+   "comments:2-4": "",
+   "comments:5-7": "",
+   "comments:8-9": "",
+   "comments:10-11": "",
+   "ends:10-12": ""
+  }
+ },
+ "music": {
+  "key": 3,
+  "seed": 712,
+  "quiet": [
+   [
+    "rule",
+    "last"
+   ]
+  ],
+  "bright": [
+   [
+    "uniq:6",
+    "comments:2"
+   ]
+  ],
+  "level": -19
+ }
+}
