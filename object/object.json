@@ -1,0 +1,23 @@
+{
+ "object": "שני מקררים קטנים מאמייל ירוק מנטה עם שלוש קופסאות אוכל על מדפי מתכת",
+ "fps": 24,
+ "size": [720, 1280],
+ "samples": 6,
+ "seed": 1,
+ "printed_words": 3,
+ "question": {
+  "lines": ["אותה פונקציה?"],
+  "plane": {"o": [0, 0.69, 4.95], "u": [1, 0, 0], "v": [0, 0, 1]},
+  "size": 0.66,
+  "col": "cream",
+  "until": "old:0",
+  "back": 0.8
+ },
+ "captions": {
+  "hide": ["hook", "same", "rule"],
+  "until": "END-0.08",
+  "max_words": 2,
+  "edit": {"trap:5-10": "", "but:0-2": "", "ask:0-1": "", "but:5-11": "", "diff:15-16": "", "answer:0-2": "", "val:6-7": "", "cod:8-9": "", "dom:7-8": "", "g:4-5": "וכל אחד", "g:6-7": "נשאר באותו", "g:8-8": ""}
+ },
+ "music": {"key": 2, "seed": 83, "quiet": [["rule:0", "answer:0"]], "bright": [["answer:0", "sin:0"]], "level": -19}
+}
