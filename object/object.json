@@ -1,0 +1,36 @@
+{
+ "object": "שלוש חולצות כדורגל מבד סגול עמוק על קולבי עץ שתלויים על מוט פלדה, עם שם משפחה באותיות שמנת על הגב ושלושה מספרי לבד שנדבקים עליהן",
+ "fps": 24,
+ "size": [720, 1280],
+ "samples": 6,
+ "seed": 87,
+ "printed_words": 3,
+ "question": {
+  "lines": ["כהן כבש!", "איזה כהן?"],
+  "screen": [540, 440],
+  "size": 190,
+  "col": "ink",
+  "until": "data:0-0.15",
+  "back": 0.55
+ },
+ "captions": {
+  "hide": ["hook", "which", "not"],
+  "max_words": 2,
+  "until": "END-0.08",
+  "edit": {
+   "trap:8-11": "",
+   "but:0-0": "אבל",
+   "but:1-11": "",
+   "source:4-5": "נקראת",
+   "rule:2-2": "",
+   "yes:7-7": ""
+  }
+ },
+ "music": {
+  "key": 2,
+  "seed": 87,
+  "quiet": [["zero:7", "zero:13"]],
+  "bright": [["rule:2", "rule:10:end"]],
+  "level": -19
+ }
+}
