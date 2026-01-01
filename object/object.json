@@ -1,0 +1,24 @@
+{
+ "object": "חשבונייה ממסגרת אגוז עם שלושה מוטות פלדה וחרוזי עץ צבועים בצהוב, בכחול ובלבן, לוח מייפל בהיר משמאל וכיס עץ מימין",
+ "fps": 24,
+ "size": [720, 1280],
+ "samples": 6,
+ "seed": 1,
+ "printed_words": 0,
+ "question": {
+  "lines": ["≤ בין השורות:", "זה סדר חלקי?"],
+  "plane": {"o": [0.0, 1.95, 9.2], "u": [1, 0, 0], "v": [0, 0, 1]},
+  "size": 1.1,
+  "col": "cream",
+  "until": "hook:-1:end+0.1",
+  "back": 0.55
+ },
+ "captions": {
+  "hide": ["hook", "rule", "no"],
+  "until": "END-0.08",
+  "size": 78,
+  "y": 1470,
+  "edit": {"refl:10-10": "", "trans:17-17": "", "div:0-8": "", "div:9-10": "", "comments:7-7": "", "comments:8-9": ""}
+ },
+ "music": {"key": 0, "seed": 79, "quiet": [["rule", "no:2:end"]], "bright": [["fix:7", "defs"]], "level": -19}
+}
