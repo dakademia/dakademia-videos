@@ -1,0 +1,24 @@
+{
+ "object": "שלוש קופסאות מתנה עגולות מקרטון בצבע שנהב עם סרט בד כחול, שמסתובבות מתחת למכסה ומונחות על שני מגשי פח ירוקים",
+ "fps": 24,
+ "size": [720, 1280],
+ "samples": 6,
+ "seed": 1,
+ "printed_words": 3,
+ "question": {
+  "lines": ["עיר וחודש:", "יחסים שונים?"],
+  "plane": {"o": [0, 4.0, 0.01], "u": [1, 0, 0], "v": [0, 1, 0]},
+  "size": 0.9,
+  "col": "cream",
+  "gap": 1.2,
+  "until": "who:0",
+  "back": 0.55
+ },
+ "captions": {
+  "hide": ["hook", "who", "rule"],
+  "max_words": 2,
+  "until": "END-0.6",
+  "edit": {"rel:8-8": "", "equiv:8-9": "", "class:0-4": "", "back:6-10": "", "comments:0-3": "", "comments:6-10": "", "again:12-13": ""}
+ },
+ "music": {"key": 3, "seed": 11, "quiet": [["rule:0", "rule:3"]], "bright": [["rule:6", "class:0"]], "level": -19}
+}
