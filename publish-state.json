@@ -867,7 +867,25 @@
       "ready": true
     },
     "discrete-math/u02-e99": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-11-29",
+          "at": "2026-11-29T11:04:14Z",
+          "url": "https://youtube.com/shorts/CoXwkQ8VmIg",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-11-29",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-11-29",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה ★ | סיכום שקילות והסקה לוגית",
       "ready": true
     }
