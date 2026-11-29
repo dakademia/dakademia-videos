@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סיכום שקילות והסקה לוגית | דקדמיה</title>
+<style>
+:root{--bg:#EEDAC1;--paper:#FFFBF3;--ink:#1C1A17;--gold:#F2B705;--tcell:#CFEBD2;--fcell:#F3C2BA;--green:#2E7D4A;--red:#B3261E;--soft:#6B5F4A}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Heebo","Assistant","Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.6}
+.m,.mono{font-family:"DejaVu Sans Mono","Menlo","Consolas","Courier New",monospace;font-weight:700;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+main{max-width:860px;margin:0 auto;padding:16px 14px 40px}
+header.top{display:flex;align-items:center;gap:14px;background:var(--paper);border:4px solid var(--ink);border-radius:20px;box-shadow:6px 7px 0 var(--ink);padding:14px 16px;margin:8px 0 22px}
+.decky{width:84px;height:84px;flex:none;border-radius:50%;border:3px solid var(--ink)}
+h1{font-size:28px;line-height:1.2;margin:0}
+h1 small{display:block;font-size:16px;font-weight:600;color:var(--soft);margin-top:4px}
+.star{color:#9A6F00}
+section{background:var(--paper);border:4px solid var(--ink);border-radius:18px;box-shadow:5px 6px 0 var(--ink);padding:14px 16px 16px;margin:0 0 20px;break-inside:avoid}
+h2{font-size:22px;margin:0 0 6px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+h2 .sym{background:var(--gold);border:3px solid var(--ink);border-radius:10px;padding:0 10px;font-size:20px}
+p{margin:6px 0}
+.rule{background:#F6EFE0;border-right:6px solid var(--gold);border-radius:8px;padding:6px 12px;margin:8px 0}
+.mistake{color:var(--red);font-weight:700}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:separate;border-spacing:3px;margin:0 auto;min-width:0}
+caption{font-size:16px;font-weight:700;color:var(--soft);padding-bottom:4px}
+th,td{border:3px solid var(--ink);border-radius:9px;padding:1px 4px;text-align:center;font-size:16px;min-width:34px}
+th{background:#fff}
+td.t{background:var(--tcell)}td.f{background:var(--fcell)}
+td.hl{box-shadow:inset 0 0 0 4px var(--gold)}
+.cmp td,.cmp th{font-size:16px}
+ul{margin:6px 0;padding-inline-start:22px}
+.message{background:var(--tcell);border:4px solid var(--green);border-radius:18px;box-shadow:5px 6px 0 var(--ink);padding:16px;font-size:22px;font-weight:800;line-height:1.5;margin:0 0 20px}
+footer{text-align:center;color:var(--soft);font-size:16px;margin-top:10px}
+@media (max-width:420px){h1{font-size:23px}th,td{padding:1px 3px;min-width:30px}}
+@media print{
+@page{size:A4;margin:12mm}
+body{background:#fff;font-size:11.5pt;line-height:1.4}
+main{max-width:none;padding:0}
+section,header.top,.message{box-shadow:none;border-width:2px;break-inside:avoid;margin-bottom:8px;padding:8px 10px}
+.decky{width:56px;height:56px}
+h1{font-size:20pt}h2{font-size:13pt}
+th,td{font-size:10pt;padding:1px 5px;border-width:2px}
+.tw{margin:4px 0}
+td.t,td.f,.message,td.hl,h2 .sym{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+<svg class="decky" role="img" aria-label="דקי" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 800 800" xmlns:c2pa="http://c2pa.org/manifest"><defs><filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/></filter></defs><rect width="800" height="800" fill="#EEE6D8"/><rect width="800" height="800" filter="url(#gr)"/><g transform="translate(400,470) scale(.98)"><g class="daki"><g transform="translate(-196,150) rotate(28)"><rect x="-13" y="-120" width="26" height="120" rx="4" fill="#2B6CB0" stroke="#1C1A17" stroke-width="8"/><rect x="-13" y="-120" width="26" height="22" rx="4" fill="#E0452B" stroke="#1C1A17" stroke-width="8"/><path d="M-13,0 L0,34 L13,0 Z" fill="#D6C6AA" stroke="#1C1A17" stroke-width="8" stroke-linejoin="round"/><path d="M-4,22 L0,34 L4,22 Z" fill="#1C1A17"/></g><g transform="rotate(-64)"><rect x="-20" y="-236" width="40" height="44" rx="6" fill="#D6C6AA" stroke="#1C1A17" stroke-width="10"/><rect x="-36" y="-262" width="72" height="32" rx="10" fill="#E0452B" stroke="#1C1A17" stroke-width="10"/></g><g transform="rotate(64)"><rect x="-18" y="-232" width="36" height="40" rx="6" fill="#D6C6AA" stroke="#1C1A17" stroke-width="10"/><rect x="-32" y="-256" width="64" height="30" rx="10" fill="#F2B705" stroke="#1C1A17" stroke-width="10"/></g><circle cx="10" cy="12" r="200" fill="#1C1A17"/><circle r="200" fill="#F2B705" stroke="#1C1A17" stroke-width="14"/><path d="M-150,-96 A178,178 0 0 1 -86,-160" fill="none" stroke="#FFF3C4" stroke-width="16" stroke-linecap="round"/><circle r="162" fill="#FBF6EC" stroke="#1C1A17" stroke-width="9"/><line x1="0.0" y1="-128.0" x2="0.0" y2="-154.0" stroke="#1C1A17" stroke-width="9" stroke-linecap="round"/><line x1="69.0" y1="-119.5" x2="77.0" y2="-133.4" stroke="#1C1A17" stroke-width="6" stroke-linecap="round"/><line x1="119.5" y1="-69.0" x2="133.4" y2="-77.0" stroke="#1C1A17" stroke-width="6" stroke-linecap="round"/><line x1="128.0" y1="-0.0" x2="154.0" y2="-0.0" stroke="#1C1A17" stroke-width="9" stroke-linecap="round"/><line x1="69.0" y1="119.5" x2="77.0" y2="133.4" stroke="#1C1A17" stroke-width="6" stroke-linecap="round"/><line x1="0.0" y1="128.0" x2="0.0" y2="154.0" stroke="#1C1A17" stroke-width="9" stroke-linecap="round"/><line x1="-69.0" y1="119.5" x2="-77.0" y2="133.4" stroke="#1C1A17" stroke-width="6" stroke-linecap="round"/><line x1="-128.0" y1="0.0" x2="-154.0" y2="0.0" stroke="#1C1A17" stroke-width="9" stroke-linecap="round"/><line x1="-119.5" y1="-69.0" x2="-133.4" y2="-77.0" stroke="#1C1A17" stroke-width="6" stroke-linecap="round"/><line x1="-69.0" y1="-119.5" x2="-77.0" y2="-133.4" stroke="#1C1A17" stroke-width="6" stroke-linecap="round"/><circle cx="-112" cy="62" r="20" fill="#E0452B" opacity=".28"/><circle cx="112" cy="62" r="20" fill="#E0452B" opacity=".28"/><g class="daki-eyes"><ellipse cx="-62" cy="8" rx="44" ry="52" fill="#fff" stroke="#1C1A17" stroke-width="9"/><circle cx="-54" cy="14" r="22" fill="#1C1A17"/><circle cx="-46.3" cy="5.199999999999999" r="6.6" fill="#fff"/><ellipse cx="62" cy="8" rx="44" ry="52" fill="#fff" stroke="#1C1A17" stroke-width="9"/><circle cx="70" cy="14" r="22" fill="#1C1A17"/><circle cx="77.7" cy="5.199999999999999" r="6.6" fill="#fff"/></g><g class="daki-face"><path d="M-92,-56 Q-62,-66 -32,-56" stroke="#1C1A17" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M32,-70 Q62,-88 94,-72" stroke="#1C1A17" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M-34,96 Q6,120 44,84" fill="none" stroke="#1C1A17" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="rotate(-9)"><path d="M-118,-176 L118,-176 L112,-122 Q0,-100 -112,-122 Z" fill="#1C1A17" stroke="#1C1A17" stroke-width="14" stroke-linejoin="round"/><path d="M-214,-196 L0,-262 L214,-196 L0,-140 Z" fill="#1C1A17" stroke="#1C1A17" stroke-width="14" stroke-linejoin="round"/><path d="M-170,-198 L0,-248" stroke="#4A453E" stroke-width="7" stroke-linecap="round"/><circle cx="0" cy="-200" r="13" fill="#E0452B" stroke="#1C1A17" stroke-width="6"/><path d="M0,-200 Q120,-212 206,-194 L210,-120" fill="none" stroke="#E0452B" stroke-width="9" stroke-linecap="round"/><path d="M196,-128 L224,-128 L232,-74 L188,-74 Z" fill="#E0452B" stroke="#1C1A17" stroke-width="7" stroke-linejoin="round"/></g><path d="M-232,-20 Q-250,10 -232,40" fill="none" stroke="#1C1A17" stroke-width="9" stroke-linecap="round"/><path d="M-256,-40 Q-282,10 -256,60" fill="none" stroke="#1C1A17" stroke-width="9" stroke-linecap="round"/><path d="M232,-20 Q250,10 232,40" fill="none" stroke="#1C1A17" stroke-width="9" stroke-linecap="round"/><path d="M256,-40 Q282,10 256,60" fill="none" stroke="#1C1A17" stroke-width="9" stroke-linecap="round"/><g class="daki-sparks"><path d="M-250,-192 Q-246.04,-173.96 -228,-170 Q-246.04,-166.04 -250,-148 Q-253.96,-166.04 -272,-170 Q-253.96,-173.96 -250,-192 Z" fill="#F2B705" stroke="#1C1A17" stroke-width="5" stroke-linejoin="round"/><path d="M262,-204 Q264.52,-192.52 276,-190 Q264.52,-187.48 262,-176 Q259.48,-187.48 248,-190 Q259.48,-192.52 262,-204 Z" fill="#E0452B" stroke="#1C1A17" stroke-width="5" stroke-linejoin="round"/><path d="M-290,-111 Q-288.02,-101.98 -279,-100 Q-288.02,-98.02 -290,-89 Q-291.98,-98.02 -301,-100 Q-291.98,-101.98 -290,-111 Z" fill="#2B6CB0" stroke="#1C1A17" stroke-width="5" stroke-linejoin="round"/></g><g class="daki-fx"></g></g></g></svg>
+<h1>שקילות והסקה לוגית<small><span class="star">★</span> דף הסיכום: כל מה שהיחידה לימדה, במקום אחד</small></h1>
+</header>
+
+<div class="message">שני פסוקים שקולים כשלוחות האמת שלהם זהים, ומסקנה נובעת רק כשאין שורה מפילה.</div>
+
+<section>
+<h2><span class="sym m">≡</span> שקילות לוגית</h2>
+<p>שני פסוקים שקולים כשיש להם אותו ערך אמת בכל שורה של לוח האמת. אפשר להחליף פסוק בפסוק שקול לו.</p>
+<p class="mistake">טעות נפוצה: "נשמע דומה" אינו שקילות. בודקים בלוח.</p>
+<p>למשל <bdi class="m">p→¬q</bdi> ו-<bdi class="m">q→¬p</bdi> נותנים בשתיהן <bdi class="m">F T T T</bdi>, ולכן הם שקולים.</p>
+</section>
+
+<section>
+<h2><span class="sym m">¬</span> דה-מורגן</h2>
+<p>שוללים את כל הפסוק: כל חלק נשלל, והקשר מתחלף (וגם הופך ל"או" ו"או" הופך ל"וגם").</p>
+<div class="rule"><bdi class="m">¬(p∧q) ≡ ¬p∨¬q</bdi><br><bdi class="m">¬(p∨q) ≡ ¬p∧¬q</bdi></div>
+<p class="mistake">טעות נפוצה: לשכוח לשלול חלק, או להשאיר את הקשר כמו שהוא.</p>
+<div class="tw"><table><caption>דה-מורגן: כל שורה זהה משני הצדדים</caption><thead><tr><th scope="col"><bdi class="m">p</bdi></th><th scope="col"><bdi class="m">q</bdi></th><th scope="col"><bdi class="m">¬(p∧q)</bdi></th><th scope="col"><bdi class="m">¬p∨¬q</bdi></th><th scope="col"><bdi class="m">¬(p∨q)</bdi></th><th scope="col"><bdi class="m">¬p∧¬q</bdi></th></tr></thead><tbody><tr><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr><tr><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr></tbody></table></div>
+</section>
+
+<section>
+<h2><span class="sym m">∧ ∨</span> חילוף, קיבוץ ופילוג</h2>
+<p>כשיש רק "וגם", או רק "או", הסדר והסוגריים חופשיים. כשמערבבים את שני הקשרים, פילוג מותר, אבל סוגריים אי אפשר להזיז כרצוננו.</p>
+<div class="rule"><bdi class="m">p∧(q∨r) ≡ (p∧q)∨(p∧r)</bdi></div>
+<p class="mistake">טעות נפוצה: לערבב סוגריים של ∧ ושל ∨. העמודה האחרונה בלוח שונה.</p>
+<div class="tw"><table><caption>פילוג: שתי עמודות זהות, ועמודה אחרת כשמחליפים את הסוגריים</caption><thead><tr><th scope="col"><bdi class="m">p</bdi></th><th scope="col"><bdi class="m">q</bdi></th><th scope="col"><bdi class="m">r</bdi></th><th scope="col"><bdi class="m">p∧(q∨r)</bdi></th><th scope="col"><bdi class="m">(p∧q)∨(p∧r)</bdi></th><th scope="col"><bdi class="m">(p∧q)∨r</bdi></th></tr></thead><tbody><tr><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t hl"><bdi class="m">T</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t hl"><bdi class="m">T</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr></tbody></table></div>
+</section>
+
+<section>
+<h2><span class="sym m">¬¬</span> שלילה כפולה, אמת ושקר קבועים</h2>
+<p>שתי שלילות מתבטלות. T הוא תמיד אמת, F הוא תמיד שקר.</p>
+<div class="rule"><bdi class="m">¬¬p ≡ p</bdi><br><bdi class="m">p∧T ≡ p</bdi> &nbsp; <bdi class="m">p∨F ≡ p</bdi> &nbsp; <bdi class="m">p∧F ≡ F</bdi></div>
+<p class="mistake">טעות נפוצה: <bdi class="m">p∧F</bdi> אינו p. הוא שקר בכל שורה.</p>
+<div class="tw"><table><caption>שלילה כפולה</caption><thead><tr><th scope="col"><bdi class="m">p</bdi></th><th scope="col"><bdi class="m">¬¬p</bdi></th></tr></thead><tbody><tr><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr></tbody></table></div>
+</section>
+
+<section>
+<h2><span class="sym m">→</span> אם-אז כ"או"</h2>
+<p>"אם p אז q" שקול ל"לא p, או q": התנאי שקר, או התוצאה אמת.</p>
+<div class="rule"><bdi class="m">p→q ≡ ¬p∨q</bdi><br><bdi class="m">¬(p→q) ≡ p∧¬q</bdi></div>
+<p class="mistake">טעות נפוצה: שלילת אם-אז אינה "אם p אז לא q". היא "p וגם לא q".</p>
+<div class="tw"><table><caption>שלילת אם-אז</caption><thead><tr><th scope="col"><bdi class="m">p</bdi></th><th scope="col"><bdi class="m">q</bdi></th><th scope="col"><bdi class="m">¬(p→q)</bdi></th><th scope="col"><bdi class="m">p∧¬q</bdi></th></tr></thead><tbody><tr><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr><tr><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr></tbody></table></div>
+</section>
+
+<section>
+<h2><span class="sym m">→ ←</span> קונטרה-פוזיטיב והפוכה</h2>
+<p>הופכים וגם שוללים: הטענה נשארת אותה טענה. רק הופכים: זו טענה אחרת.</p>
+<div class="rule"><bdi class="m">p→q ≡ ¬q→¬p</bdi><br>הפוכה: <bdi class="m">q→p</bdi> (טענה אחרת)<br>הפוכה-שלילית: <bdi class="m">¬p→¬q</bdi> (שקולה להפוכה, לא לטענה המקורית)</div>
+<p class="mistake">טעות נפוצה: לחשוב שההפוכה שקולה לטענה המקורית.</p>
+<div class="tw"><table><caption>לוח אחד: שלוש עמודות זהות, ורביעית שונה</caption><thead><tr><th scope="col"><bdi class="m">p</bdi></th><th scope="col"><bdi class="m">q</bdi></th><th scope="col"><bdi class="m">p→q</bdi></th><th scope="col"><bdi class="m">¬p∨q</bdi></th><th scope="col"><bdi class="m">¬q→¬p</bdi></th><th scope="col"><bdi class="m">q→p</bdi></th></tr></thead><tbody><tr><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t hl"><bdi class="m">T</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f hl"><bdi class="m">F</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr></tbody></table></div>
+</section>
+
+<section>
+<h2><span class="sym m">≡ ↔</span> שקילות מול ↔</h2>
+<p><bdi class="m">↔</bdi> הוא קשר בתוך פסוק, ונבדק שורה אחר שורה. <bdi class="m">≡</bdi> היא טענה על הלוח כולו: שני פסוקים שווים בכל השורות. פסוק <bdi class="m">A↔B</bdi> שהוא אמת בכל שורה אומר ש-A ו-B שקולים.</p>
+<p class="mistake">טעות נפוצה: אמת בשורה אחת אינה שקילות.</p>
+<div class="tw"><table><caption>↔ מול ≡</caption><thead><tr><th scope="col"><bdi class="m">p</bdi></th><th scope="col"><bdi class="m">q</bdi></th><th scope="col"><bdi class="m">p↔q</bdi></th><th scope="col"><bdi class="m">(p→q)↔(¬p∨q)</bdi></th></tr></thead><tbody><tr><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr></tbody></table></div>
+</section>
+
+<section>
+<h2><span class="sym m">≡≡≡</span> פישוט בשרשרת שקילויות</h2>
+<p>כל צעד מחליף חוק שקילות אחד, והסוף שקול להתחלה. למשל:</p>
+<div class="rule"><bdi class="m">¬(p∧¬q)</bdi><br><bdi class="m">≡ ¬p∨¬¬q</bdi> (דה-מורגן)<br><bdi class="m">≡ ¬p∨q</bdi> (שלילה כפולה)<br><bdi class="m">≡ p→q</bdi> (אם-אז כ"או")</div>
+<p class="mistake">טעויות נפוצות: לדלג על צעד, או לנחש תוצאה. למשל <bdi class="m">q→p</bdi> אינו שקול כאן.</p>
+<div class="tw"><table><caption>הצעד האחרון והתחלה: אותה עמודה</caption><thead><tr><th scope="col"><bdi class="m">p</bdi></th><th scope="col"><bdi class="m">q</bdi></th><th scope="col"><bdi class="m">¬(p∧¬q)</bdi></th><th scope="col"><bdi class="m">p→q</bdi></th></tr></thead><tbody><tr><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr></tbody></table></div>
+</section>
+
+<section>
+<h2><span class="sym m">⇒</span> גרירה לוגית</h2>
+<p>"A גורר את B" נכתב <bdi class="m">A ⇒ B</bdi> ופירושו: <bdi class="m">A→B</bdi> אמת בכל שורה. שורה אחת אינה מספיקה.</p>
+<p class="mistake">טעות נפוצה: לחשוב ש-<bdi class="m">p∨q ⇒ p</bdi>. בשורה שבה רק q אמת הטענה נכשלת. הכיוון ההפוך נכון: <bdi class="m">p ⇒ p∨q</bdi>.</p>
+<div class="tw"><table><caption>(p∨q)→p אינה אמת בכל שורה; p→(p∨q) כן</caption><thead><tr><th scope="col"><bdi class="m">p</bdi></th><th scope="col"><bdi class="m">q</bdi></th><th scope="col"><bdi class="m">(p∨q)→p</bdi></th><th scope="col"><bdi class="m">p→(p∨q)</bdi></th></tr></thead><tbody><tr><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f hl"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr></tbody></table></div>
+</section>
+
+<section>
+<h2><span class="sym m">⇒</span> כללי הסקה</h2>
+<p>"נובע" פירושו: אין שורה שבה כל ההנחות אמת והמסקנה שקר.</p>
+<div class="rule">יש תנאי, יש תוצאה: <bdi class="m">p→q, p ⇒ q</bdi><br>אין תוצאה, אין תנאי: <bdi class="m">p→q, ¬q ⇒ ¬p</bdi><br>שרשרת: <bdi class="m">p→q, q→r ⇒ p→r</bdi></div>
+<p class="mistake">טעות נפוצה: להסיק תנאי מהתוצאה לבדה. מ-<bdi class="m">p→q</bdi> ומ-q אי אפשר להסיק p.</p>
+</section>
+
+<section>
+<h2><span class="sym m">⇒</span> מסתירה נובע הכול</h2>
+<p>כשההנחות סותרות זו את זו, אין שורה שבה כולן אמת, ולכן כל מסקנה נובעת. למשל <bdi class="m">p, ¬p ⇒ q</bdi>.</p>
+<p class="mistake">טעות נפוצה: "נובע" אינו "הוכח". מהנחות סותרות לא הוכח דבר.</p>
+<div class="tw"><table><caption>הנחות סותרות: אין שורה ששתיהן אמת</caption><thead><tr><th scope="col"><bdi class="m">p</bdi></th><th scope="col"><bdi class="m">¬p</bdi></th></tr></thead><tbody><tr><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr></tbody></table></div>
+</section>
+
+<section>
+<h2><span class="sym m">✓</span> בדיקת טיעון בלוח אמת</h2>
+<p>כותבים עמודה לכל הנחה ולמסקנה, ובודקים כל שורה. הטיעון תקף כשאין שורה שבה ההנחות אמת והמסקנה שקר. אם יש שורה כזאת, היא "השורה המפילה".</p>
+<p class="mistake">טעות נפוצה: "נשמע משכנע" אינו תקף. הלוח מכריע.</p>
+<div class="tw"><table><caption>טיעון לא תקף: p→q, q ⇒ p נכשל בשורה אחת</caption><thead><tr><th scope="col"><bdi class="m">p</bdi></th><th scope="col"><bdi class="m">q</bdi></th><th scope="col"><bdi class="m">הנחה p→q</bdi></th><th scope="col"><bdi class="m">הנחה q</bdi></th><th scope="col"><bdi class="m">מסקנה p</bdi></th></tr></thead><tbody><tr><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="t hl"><bdi class="m">T</bdi></td><td class="t hl"><bdi class="m">T</bdi></td><td class="f hl"><bdi class="m">F</bdi></td></tr><tr><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="t"><bdi class="m">T</bdi></td><td class="f"><bdi class="m">F</bdi></td><td class="f"><bdi class="m">F</bdi></td></tr></tbody></table></div>
+<p>בשורה השלישית שתי ההנחות T והמסקנה F, ולכן הטיעון <bdi class="m">p→q, q ⇒ p</bdi> אינו תקף. לעומת זאת <bdi class="m">p→q, p ⇒ q</bdi> תקף: אין בו שורה מפילה.</p>
+</section>
+
+<footer>דקדמיה · דף הסיכום ליחידה "שקילות והסקה לוגית"</footer>
+</main>
+</body>
+</html>
