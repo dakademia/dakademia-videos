@@ -926,7 +926,25 @@
       "ready": true
     },
     "discrete-math/u03-e02": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-11-29",
+          "at": "2026-11-29T14:29:48Z",
+          "url": "https://youtube.com/shorts/w7j-PZ_Lt0s",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-11-29",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-11-29",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.2 | לכל (∀) וקיים (∃)",
       "ready": true
     },
