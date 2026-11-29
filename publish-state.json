@@ -880,7 +880,25 @@
       "ready": true
     },
     "discrete-math/u03-e01": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-11-29",
+          "at": "2026-11-29T13:10:51Z",
+          "url": "https://youtube.com/shorts/wJDtJxT6iBY",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-11-29",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-11-29",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.1 | פרדיקט ומשתנה חופשי",
       "ready": true
     },
