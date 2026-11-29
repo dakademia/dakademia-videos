@@ -59,3 +59,4 @@
 | `discrete-math/u02-e99` | בדידה ★ \| סיכום שקילות והסקה לוגית | [✅](https://youtube.com/shorts/CoXwkQ8VmIg) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e00` | בדידה 3.0 \| מי אוהב את מי | [✅](https://youtube.com/shorts/qwV8Roqf22E) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e01` | בדידה 3.1 \| פרדיקט ומשתנה חופשי | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u03-e02` | בדידה 3.2 \| לכל (∀) וקיים (∃) | ⬜ | ⬜ | ⬜ |  |
