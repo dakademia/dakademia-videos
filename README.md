@@ -2,7 +2,7 @@
 
 סרטונים מוגמרים של **דקדמיה** (Dakademia), מאוחסנים כאן כדי שלכל סרטון תהיה כתובת ציבורית ישירה ויציבה ללא תלות במקום אחר. הפרסום נעשה עם הסקיל `shorts-uploader` (בלי Buffer); כרגע רק ל-YouTube.
 
-המאגר הזה הוא אחסון בלבד. הקוד, ההנחיות והדמות נמצאים ב-[merdok13443/skills](https://github.com/merdok13443/skills).
+המאגר הזה הוא אחסון בלבד. הקוד, ההנחיות והדמות נמצאים ב-[dakademia/skills](https://github.com/dakademia/skills).
 
 ## מבנה
 
@@ -24,7 +24,7 @@ publish-state.json     # מצב פרסום לכל סרטון (ראו PUBLISH-STA
 כל קובץ זמין מיד אחרי ה-push בכתובת ישירה:
 
 ```
-https://raw.githubusercontent.com/merdok13443/dakademia-videos/<sha>/<course-slug>/u01-e03.mp4
+https://raw.githubusercontent.com/dakademia/dakademia-videos/<sha>/<course-slug>/u01-e03.mp4
 ```
 
 `<sha>` הוא ה-commit שמכיל את הקובץ (כתובת מוצמדת, לא נשברת כשענף נמחק או קובץ מועבר). ראו `PUBLISHING-DAKI.md` בסקיל.
