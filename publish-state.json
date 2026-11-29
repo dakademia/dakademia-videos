@@ -949,7 +949,25 @@
       "ready": true
     },
     "discrete-math/u03-e03": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-11-29",
+          "at": "2026-11-29T17:15:38Z",
+          "url": "https://youtube.com/shorts/mxFdmZuWltk",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-11-29",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-11-29",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.3 | הצרנה עם כמתים",
       "ready": true
     },
