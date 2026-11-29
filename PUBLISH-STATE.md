@@ -60,3 +60,4 @@
 | `discrete-math/u03-e00` | בדידה 3.0 \| מי אוהב את מי | [✅](https://youtube.com/shorts/qwV8Roqf22E) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e01` | בדידה 3.1 \| פרדיקט ומשתנה חופשי | [✅](https://youtube.com/shorts/wJDtJxT6iBY) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e02` | בדידה 3.2 \| לכל (∀) וקיים (∃) | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u03-e03` | בדידה 3.3 \| הצרנה עם כמתים | ⬜ | ⬜ | ⬜ |  |
