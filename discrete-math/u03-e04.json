@@ -26,5 +26,11 @@
     "youtube": "pending",
     "instagram": "skipped",
     "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 97.0,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
   }
 }
