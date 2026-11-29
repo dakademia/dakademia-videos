@@ -563,7 +563,25 @@
       "ready": true
     },
     "discrete-math/u03-e00": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-11-29",
+          "at": "2026-11-29T12:07:33Z",
+          "url": "https://youtube.com/shorts/qwV8Roqf22E",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-11-29",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-11-29",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.0 | מי אוהב את מי",
       "ready": true
     },
