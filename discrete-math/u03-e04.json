@@ -1,0 +1,30 @@
+{
+  "course": "discrete-math",
+  "unit": 3,
+  "episode": 4,
+  "file": "u03-e04.mp4",
+  "url": null,
+  "keyword": "כמת חסום",
+  "question": "מה זה כמת חסום ומה ההבדל בין ∀x∈A ל-∃x∈A?",
+  "question_source": null,
+  "youtube": {
+    "title": "בדידה 3.4 | כמתים חסומים #shorts",
+    "description": "מה זה כמת חסום ומה ההבדל בין ∀x∈A ל-∃x∈A? הסרטון בודק משפט אחד על מי שהלך על הירח ומראה על מי הכמת בכלל מסתכל.\n\nהסרטון מסביר כמת חסום: מה ∀x∈A ו-∃x∈A אומרים ובאילו איברים הם בודקים.\n\n#דקדמיה #בדידה #כמתחסום #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "כמת חסום",
+      "מתמטיקה בדידה",
+      "כמתים",
+      "לוגיקה"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  }
+}
