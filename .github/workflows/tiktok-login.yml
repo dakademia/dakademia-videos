@@ -46,6 +46,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: dakademia/skills
+          ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}   # read-only deploy key of dakademia/skills (private repo)
           ref: dev
           path: skills
 
