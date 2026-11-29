@@ -3,7 +3,7 @@ name: TikTok login
 # One-time (and again only if TikTok says the login expired, about once a year): turns the single-use code of the TikTok
 # login page into an encrypted refresh-token file `tiktok-token.enc` on `dev`. The file is encrypted with the TikTok client
 # secret, so the public repo does not expose anything usable. Secrets needed first: TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET.
-# Rules: merdok13443/skills, daki-dakademia/PUBLISHING-DAKI.md, section "TikTok".
+# Rules: dakademia/skills, daki-dakademia/PUBLISHING-DAKI.md, section "TikTok".
 
 on:
   workflow_dispatch:
@@ -22,7 +22,7 @@ on:
         description: 'The redirect URI registered in the TikTok app (only for exchange)'
         required: false
         type: string
-        default: 'https://merdok13443.github.io/dakademia-videos/'
+        default: 'https://dakademia.github.io/dakademia-videos/'
 
 permissions:
   contents: write
@@ -45,7 +45,7 @@ jobs:
       - name: Check out skills repo (dev)
         uses: actions/checkout@v4
         with:
-          repository: merdok13443/skills
+          repository: dakademia/skills
           ref: dev
           path: skills
 

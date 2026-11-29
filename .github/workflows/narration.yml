@@ -52,7 +52,7 @@ jobs:
       - name: Check out skills repo (dev)
         uses: actions/checkout@v4
         with:
-          repository: merdok13443/skills
+          repository: dakademia/skills
           ref: dev
           path: skills
 
