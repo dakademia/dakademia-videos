@@ -972,7 +972,25 @@
       "ready": true
     },
     "discrete-math/u03-e04": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-11-30",
+          "at": "2026-11-30T10:39:42Z",
+          "url": "https://youtube.com/shorts/R_j6zk7mwwc",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-11-30",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-11-30",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.4 | כמתים חסומים",
       "ready": true
     },
