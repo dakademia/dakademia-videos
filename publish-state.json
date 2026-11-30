@@ -995,7 +995,25 @@
       "ready": true
     },
     "discrete-math/u03-e05": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-11-30",
+          "at": "2026-11-30T11:46:03Z",
+          "url": "https://youtube.com/shorts/4vkbGf9buig",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-11-30",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-11-30",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.5 | שני כמתים: הסדר משנה",
       "ready": true
     }
