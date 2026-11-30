@@ -1,0 +1,31 @@
+{
+  "course": "discrete-math",
+  "unit": 3,
+  "episode": 5,
+  "file": "u03-e05.mp4",
+  "url": null,
+  "keyword": "סדר הכמתים",
+  "question": "האם יש הבדל בין ״לכל x קיים y״ ל״קיים y לכל x״?",
+  "question_source": null,
+  "youtube": {
+    "title": "בדידה 3.5 | שני כמתים: הסדר משנה #shorts",
+    "description": "האם יש הבדל בין ״לכל x קיים y״ ל״קיים y לכל x״? הסרטון בודק שני משפטים עם אותן מילים על שלושה טלפונים וכבלי טעינה, ומראה מה משתנה כשהסדר מתהפך.\n\nהסרטון מסביר מה ההבדל בין ∀x∃y ל-∃y∀x ולמה סדר הכמתים משנה את המשמעות.\n\n#דקדמיה #בדידה #סדרהכמתים #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "סדר הכמתים",
+      "מתמטיקה בדידה",
+      "סדר כמתים",
+      "כמתים מרובים",
+      "כמתים"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  }
+}
