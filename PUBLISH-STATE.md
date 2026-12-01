@@ -63,3 +63,4 @@
 | `discrete-math/u03-e03` | בדידה 3.3 \| הצרנה עם כמתים | [✅](https://youtube.com/shorts/mxFdmZuWltk) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e04` | בדידה 3.4 \| כמתים חסומים | [✅](https://youtube.com/shorts/R_j6zk7mwwc) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e05` | בדידה 3.5 \| שני כמתים: הסדר משנה | [✅](https://youtube.com/shorts/4vkbGf9buig) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u03-e06` | בדידה 3.6 \| שלילת כמתים | ⬜ | ⬜ | ⬜ |  |
