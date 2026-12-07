@@ -1,0 +1,37 @@
+{
+  "course": "discrete-math",
+  "unit": 3,
+  "episode": 8,
+  "file": "u03-e08.mp4",
+  "url": null,
+  "keyword": "דוגמה נגדית",
+  "question": "כמה דוגמאות מספיקות כדי להוכיח טענה על כל הקלפים בחפיסה?",
+  "question_source": null,
+  "youtube": {
+    "title": "בדידה 3.8 | דוגמה נגדית והוכחת קיום #shorts",
+    "description": "כמה דוגמאות מספיקות כדי להוכיח טענה על כל הקלפים בחפיסה? הסרטון בודק משפט אחד על מלכי חפיסת הקלפים ומראה מה אפשר ללמוד משלוש דוגמאות.\n\nהסרטון מסביר דוגמה נגדית והוכחת קיום: איך מקרה אחד מפריך טענת ״לכל״ ומוכיח ״קיים״.\n\n#דקדמיה #בדידה #דוגמהנגדית #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "דוגמה נגדית",
+      "מתמטיקה בדידה",
+      "הוכחת קיום",
+      "כמתים",
+      "הפרכה"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 100.0,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
