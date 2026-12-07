@@ -1,0 +1,45 @@
+name: YouTube token health
+
+# Early warning (2026-12-07): once a day, refresh the YouTube upload token from the secret YT_TOKEN_JSON.
+# A revoked or expired refresh token fails this run, and GitHub then emails the repo owner, long before an
+# upload run depends on it. Nothing is uploaded and no token value is printed.
+
+on:
+  schedule:
+    - cron: '35 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install google-auth requests
+      - name: Refresh the token
+        env:
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          from google.oauth2.credentials import Credentials
+          from google.auth.transport.requests import Request
+          raw = os.environ.get('YT_TOKEN_JSON', '').strip()
+          if not raw:
+              sys.exit('YT_TOKEN_JSON is empty or missing')
+          try:
+              info = json.loads(raw)
+          except ValueError:
+              sys.exit('YT_TOKEN_JSON is not valid JSON')
+          creds = Credentials.from_authorized_user_info(info)
+          try:
+              creds.refresh(Request())
+          except Exception as e:
+              sys.exit('YouTube refresh token is revoked or expired (%s). Renew it: run renew_token.py on the PC and update the YT_TOKEN_JSON secret.' % type(e).__name__)
+          print('YouTube token OK (refreshed)')
+          PY
