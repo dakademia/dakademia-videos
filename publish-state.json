@@ -1046,7 +1046,25 @@
       "ready": true
     },
     "discrete-math/u03-e07": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-07",
+          "at": "2026-12-07T14:38:52Z",
+          "url": "https://youtube.com/shorts/MJxLYWBCxvQ",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-07",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-07",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.7 | דחיפת שלילה פנימה",
       "ready": true
     }
