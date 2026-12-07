@@ -1039,6 +1039,11 @@
       },
       "title": "בדידה 3.6 | שלילת כמתים",
       "ready": true
+    },
+    "discrete-math/u03-e08": {
+      "platforms": {},
+      "title": "בדידה 3.8 | דוגמה נגדית והוכחת קיום",
+      "ready": true
     }
   }
 }
