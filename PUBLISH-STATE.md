@@ -66,3 +66,4 @@
 | `discrete-math/u03-e06` | בדידה 3.6 \| שלילת כמתים | [✅](https://youtube.com/shorts/yeTBLjrPCWQ) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e07` | בדידה 3.7 \| דחיפת שלילה פנימה | [✅](https://youtube.com/shorts/MJxLYWBCxvQ) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e08` | בדידה 3.8 \| דוגמה נגדית והוכחת קיום | [✅](https://youtube.com/shorts/RaGYA7KSy9Y) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u03-e09` | בדידה 3.9 \| הוכחה ישירה | ⬜ | ⬜ | ⬜ |  |
