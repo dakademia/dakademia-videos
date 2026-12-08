@@ -1087,7 +1087,25 @@
       "ready": true
     },
     "discrete-math/u03-e09": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-08",
+          "at": "2026-12-08T09:28:06Z",
+          "url": "https://youtube.com/shorts/feraSidd-1A",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-08",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-08",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.9 | הוכחה ישירה",
       "ready": true
     }
