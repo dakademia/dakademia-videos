@@ -1108,6 +1108,11 @@
       },
       "title": "בדידה 3.9 | הוכחה ישירה",
       "ready": true
+    },
+    "discrete-math/u03-e10": {
+      "platforms": {},
+      "title": "בדידה 3.10 | הוכחת ״לכל x קיים y״",
+      "ready": true
     }
   }
 }

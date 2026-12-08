@@ -1,0 +1,38 @@
+{
+  "course": "discrete-math",
+  "unit": 3,
+  "episode": 10,
+  "file": "u03-e10.mp4",
+  "url": null,
+  "keyword": "לכל x קיים y",
+  "question": "איך מוכיחים ״לכל x קיים y״ כש-y תלוי ב-x?",
+  "question_source": null,
+  "youtube": {
+    "title": "בדידה 3.10 | הוכחת ״לכל x קיים y״ #shorts",
+    "description": "איך מוכיחים ״לכל x קיים y״ כש-y תלוי ב-x? הסרטון מראה איך רובוט מנצח באבן נייר ומספריים בלי מהלך אחד שמנצח הכול.\n\nהסרטון מסביר איך מוכיחים לכל x קיים y: לוקחים x שרירותי ובונים ממנו y.\n\n#דקדמיה #בדידה #לכלxקייםy #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "לכל x קיים y",
+      "מתמטיקה בדידה",
+      "הוכחת קיום",
+      "כמתים מרובים",
+      "בחירה תלויה",
+      "x שרירותי"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 96.0,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
