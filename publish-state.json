@@ -1110,7 +1110,25 @@
       "ready": true
     },
     "discrete-math/u03-e10": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-08",
+          "at": "2026-12-08T16:27:02Z",
+          "url": "https://youtube.com/shorts/hxtpuIfaqLo",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-08",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-08",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.10 | הוכחת ״לכל x קיים y״",
       "ready": true
     }
