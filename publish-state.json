@@ -1133,7 +1133,25 @@
       "ready": true
     },
     "discrete-math/u03-e11": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-09",
+          "at": "2026-12-09T08:03:43Z",
+          "url": "https://youtube.com/shorts/c7vw2UyI6YQ",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-09",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-09",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.11 | הוכחה בקונטרה-פוזיטיב",
       "ready": true
     }
