@@ -1,0 +1,37 @@
+{
+  "course": "discrete-math",
+  "unit": 3,
+  "episode": 12,
+  "file": "u03-e12.mp4",
+  "url": null,
+  "keyword": "הוכחה בשלילה",
+  "question": "איך עובדת הוכחה בשלילה?",
+  "question_source": null,
+  "youtube": {
+    "title": "בדידה 3.12 | הוכחה בשלילה: √2 אינו רציונלי #shorts",
+    "description": "איך עובדת הוכחה בשלילה? הסרטון מראה איך מטבע ״עתיק״ שעליו חרוט ״50 לפני הספירה״ מתגלה כמזויף.\n\nהסרטון מסביר הוכחה בשלילה: מניחים שהטענה שגויה, מגיעים לסתירה, ומסיקים שהטענה נכונה, כמו בהוכחה ש-√2 אינו רציונלי.\n\n#דקדמיה #בדידה #הוכחהבשלילה #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "הוכחה בשלילה",
+      "מתמטיקה בדידה",
+      "סתירה",
+      "שורש 2 אי רציונלי",
+      "שיטות הוכחה"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 97.5,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}

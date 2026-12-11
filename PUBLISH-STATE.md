@@ -69,3 +69,4 @@
 | `discrete-math/u03-e09` | בדידה 3.9 \| הוכחה ישירה | [✅](https://youtube.com/shorts/feraSidd-1A) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e10` | בדידה 3.10 \| הוכחת ״לכל x קיים y״ | [✅](https://youtube.com/shorts/hxtpuIfaqLo) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e11` | בדידה 3.11 \| הוכחה בקונטרה-פוזיטיב | [✅](https://youtube.com/shorts/c7vw2UyI6YQ) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u03-e12` | בדידה 3.12 \| הוכחה בשלילה: √2 אינו רציונלי | ⬜ | ⬜ | ⬜ |  |
