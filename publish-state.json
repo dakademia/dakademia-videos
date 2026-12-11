@@ -1156,7 +1156,25 @@
       "ready": true
     },
     "discrete-math/u03-e12": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-11",
+          "at": "2026-12-11T14:19:43Z",
+          "url": "https://youtube.com/shorts/jj-XnaT8h2k",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-11",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-11",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.12 | הוכחה בשלילה: √2 אינו רציונלי",
       "ready": true
     }
