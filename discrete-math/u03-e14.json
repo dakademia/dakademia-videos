@@ -1,0 +1,36 @@
+{
+  "course": "discrete-math",
+  "unit": 3,
+  "episode": 14,
+  "file": "u03-e14.mp4",
+  "url": null,
+  "keyword": "הוכחה בפיצול למקרים",
+  "question": "איך עובדת הוכחה בפיצול למקרים?",
+  "question_source": null,
+  "youtube": {
+    "title": "בדידה 3.14 | הוכחה בפיצול למקרים #shorts",
+    "description": "איך עובדת הוכחה בפיצול למקרים? הסרטון מראה איך שאלה שנראית חסרת מידע נפתרת בלי לדעת איזה מקרה נכון.\n\nהסרטון מסביר הוכחה בפיצול למקרים: מכסים את כל האפשרויות ומוכיחים את אותה מסקנה בכל מקרה.\n\n#דקדמיה #בדידה #הוכחהבפיצוללמקרים #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "הוכחה בפיצול למקרים",
+      "מתמטיקה בדידה",
+      "שיטות הוכחה",
+      "הוכחה"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 97.0,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
