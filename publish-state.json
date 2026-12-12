@@ -1179,7 +1179,25 @@
       "ready": true
     },
     "discrete-math/u03-e14": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-12",
+          "at": "2026-12-12T09:11:05Z",
+          "url": "https://youtube.com/shorts/14NXq2W9ZRc",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-12",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-12",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.14 | הוכחה בפיצול למקרים",
       "ready": true
     }
