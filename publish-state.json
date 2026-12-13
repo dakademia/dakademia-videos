@@ -1202,7 +1202,25 @@
       "ready": true
     },
     "discrete-math/u03-e13": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-13",
+          "at": "2026-12-13T14:34:12Z",
+          "url": "https://youtube.com/shorts/eTQKrD5pUlY",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-13",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-13",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 3.13 | הוכחת אם ורק אם",
       "ready": true
     }
