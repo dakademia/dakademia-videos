@@ -1200,6 +1200,11 @@
       },
       "title": "בדידה 3.14 | הוכחה בפיצול למקרים",
       "ready": true
+    },
+    "discrete-math/u03-e13": {
+      "platforms": {},
+      "title": "בדידה 3.13 | הוכחת אם ורק אם",
+      "ready": true
     }
   }
 }
