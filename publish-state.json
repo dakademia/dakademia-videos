@@ -1225,7 +1225,25 @@
       "ready": true
     },
     "discrete-math/u03-e99": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-14",
+          "at": "2026-12-14T08:56:26Z",
+          "url": "https://youtube.com/shorts/dSg8R0FrEQ0",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-14",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-14",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה ★ | סיכום כמתים ושיטות הוכחה",
       "ready": true
     }
