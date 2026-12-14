@@ -1,0 +1,41 @@
+{
+  "course": "discrete-math",
+  "unit": 3,
+  "episode": 99,
+  "file": "u03-e99.mp4",
+  "url": null,
+  "keyword": "כמתים",
+  "question": "איפה אפשר לראות את כל הכמתים ושיטות ההוכחה ביחד?",
+  "question_source": null,
+  "youtube": {
+    "title": "בדידה ★ | סיכום כמתים ושיטות הוכחה #shorts",
+    "description": "איפה אפשר לראות את כל הכמתים ושיטות ההוכחה ביחד? בסרטון: לכל וקיים, סדר הכמתים, שלילה והשיטות להוכיח, ובתיאור דף סיכום.\n\nסיכום כמתים בבדידה: לכל, קיים, שלילת כמתים, דוגמה נגדית והוכחה ישירה, בקונטרה-פוזיטיב, בשלילה ובפיצול למקרים.\n\nדף סיכום עם כל הנוסחאות והטבלאות של היחידה: https://dakademia.github.io/dakademia-videos/sheets/discrete-math/u03.html\n\n#דקדמיה #בדידה #כמתים #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "כמתים",
+      "מתמטיקה בדידה",
+      "לכל וקיים",
+      "שיטות הוכחה"
+    ]
+  },
+  "sheet_url": "https://dakademia.github.io/dakademia-videos/sheets/discrete-math/u03.html",
+  "instagram": {
+    "caption": "איפה אפשר לראות את כל הכמתים ושיטות ההוכחה ביחד?\n\nכמתים ושיטות הוכחה על דף אחד: לכל, קיים, שלילה והשיטות להוכיח. דף סיכום מלא בקישור בתיאור ב-YouTube.\n\nדף סיכום: https://dakademia.github.io/dakademia-videos/sheets/discrete-math/u03.html\n\n📌 שמרו לפני המבחן · שלחו למי שלומד איתכם בדידה\n\n#דקדמיה #בדידה #כמתים #סטודנטים #מתמטיקה"
+  },
+  "tiktok": {
+    "title": "בדידה ★ | סיכום כמתים ושיטות הוכחה",
+    "caption": "כמתים בבדידה. איפה אפשר לראות את כל הכמתים ושיטות ההוכחה ביחד?\nאיזו שיטת הוכחה הכי מבלבלת אתכם?\n\n#דקדמיה #בדידה #כמתים #סטודנטים #מתמטיקה #לימודים #תואר #מבחנים"
+  },
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 97.4,
+    "pass": true,
+    "type": "summary",
+    "rubric": ""
+  }
+}
