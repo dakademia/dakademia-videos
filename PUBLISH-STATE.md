@@ -72,3 +72,4 @@
 | `discrete-math/u03-e12` | בדידה 3.12 \| הוכחה בשלילה: √2 אינו רציונלי | [✅](https://youtube.com/shorts/jj-XnaT8h2k) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e13` | בדידה 3.13 \| הוכחת אם ורק אם | [✅](https://youtube.com/shorts/eTQKrD5pUlY) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e14` | בדידה 3.14 \| הוכחה בפיצול למקרים | [✅](https://youtube.com/shorts/14NXq2W9ZRc) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u03-e99` | בדידה ★ \| סיכום כמתים ושיטות הוכחה | ⬜ | ⬜ | ⬜ |  |
