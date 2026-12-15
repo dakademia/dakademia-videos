@@ -75,4 +75,4 @@
 | `discrete-math/u03-e99` | בדידה ★ \| סיכום כמתים ושיטות הוכחה | [✅](https://youtube.com/shorts/dSg8R0FrEQ0) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u04-e00` | בדידה 4.0 \| כמה חתיכות פיצה | [✅](https://youtube.com/shorts/XmVsEQjkIFM) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u04-e01` | בדידה 4.1 \| רוב הסטודנטים טועים כאן: מה חסר בהוכחה באינדוקציה? | [✅](https://youtube.com/shorts/GxrB0DBztHk) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u04-e02` | בדידה 4.2 \| רוב הסטודנטים טועים: מה מוכיחים בצעד? | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u04-e02` | בדידה 4.2 \| רוב הסטודנטים טועים: מה מוכיחים בצעד? | [✅](https://youtube.com/shorts/eOGSWFbB65U) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
