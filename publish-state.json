@@ -1317,7 +1317,25 @@
       "ready": true
     },
     "discrete-math/u04-e03": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-15",
+          "at": "2026-12-15T14:46:21Z",
+          "url": "https://youtube.com/shorts/nTx8ExKnT4g",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-15",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-15",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 4.3 | רוב הסטודנטים טועים: איך עוברים ל-n+1?",
       "ready": true
     }
