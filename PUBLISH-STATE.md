@@ -74,3 +74,4 @@
 | `discrete-math/u03-e14` | בדידה 3.14 \| הוכחה בפיצול למקרים | [✅](https://youtube.com/shorts/14NXq2W9ZRc) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u03-e99` | בדידה ★ \| סיכום כמתים ושיטות הוכחה | [✅](https://youtube.com/shorts/dSg8R0FrEQ0) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u04-e00` | בדידה 4.0 \| כמה חתיכות פיצה | [✅](https://youtube.com/shorts/XmVsEQjkIFM) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u04-e01` | בדידה 4.1 \| רוב הסטודנטים טועים כאן: מה חסר בהוכחה באינדוקציה? | ⬜ | ⬜ | ⬜ |  |
