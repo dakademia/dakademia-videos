@@ -1340,7 +1340,25 @@
       "ready": true
     },
     "discrete-math/u04-e04": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-15",
+          "at": "2026-12-15T18:00:27Z",
+          "url": "https://youtube.com/shorts/wRWI7ahv0RI",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-15",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-15",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 4.4 | למה צריך גם בסיס וגם מעבר",
       "ready": true
     }

@@ -77,4 +77,4 @@
 | `discrete-math/u04-e01` | בדידה 4.1 \| רוב הסטודנטים טועים כאן: מה חסר בהוכחה באינדוקציה? | [✅](https://youtube.com/shorts/GxrB0DBztHk) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u04-e02` | בדידה 4.2 \| רוב הסטודנטים טועים: מה מוכיחים בצעד? | [✅](https://youtube.com/shorts/eOGSWFbB65U) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u04-e03` | בדידה 4.3 \| רוב הסטודנטים טועים: איך עוברים ל-n+1? | [✅](https://youtube.com/shorts/nTx8ExKnT4g) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u04-e04` | בדידה 4.4 \| למה צריך גם בסיס וגם מעבר | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u04-e04` | בדידה 4.4 \| למה צריך גם בסיס וגם מעבר | [✅](https://youtube.com/shorts/wRWI7ahv0RI) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
