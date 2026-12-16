@@ -1386,7 +1386,25 @@
       "ready": true
     },
     "discrete-math/u04-e06": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-16",
+          "at": "2026-12-16T14:17:05Z",
+          "url": "https://youtube.com/shorts/xve_AbBlNXQ",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-16",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-16",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 4.6 | אינדוקציה שלמה",
       "ready": true
     }
