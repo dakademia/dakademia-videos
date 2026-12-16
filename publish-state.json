@@ -1363,7 +1363,25 @@
       "ready": true
     },
     "discrete-math/u04-e05": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-16",
+          "at": "2026-12-16T09:30:47Z",
+          "url": "https://youtube.com/shorts/8sV3naDQO1Y",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-16",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-16",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 4.5 | איפה בודקים את הבסיס? יש פה מלכודת",
       "ready": true
     }
