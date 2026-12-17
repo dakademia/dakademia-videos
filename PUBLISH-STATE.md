@@ -81,4 +81,4 @@
 | `discrete-math/u04-e05` | בדידה 4.5 \| איפה בודקים את הבסיס? יש פה מלכודת | [✅](https://youtube.com/shorts/8sV3naDQO1Y) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u04-e06` | בדידה 4.6 \| אינדוקציה שלמה | [✅](https://youtube.com/shorts/xve_AbBlNXQ) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u04-e07` | בדידה 4.7 \| עקרון המינימום | [✅](https://youtube.com/shorts/q_AaFtrPsf0) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u04-e08` | בדידה 4.8 \| הגדרה ברקורסיה | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u04-e08` | בדידה 4.8 \| הגדרה ברקורסיה | [✅](https://youtube.com/shorts/HEuC9tVUuxE) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |

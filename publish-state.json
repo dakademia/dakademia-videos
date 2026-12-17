@@ -1432,7 +1432,25 @@
       "ready": true
     },
     "discrete-math/u04-e08": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-17",
+          "at": "2026-12-17T08:17:23Z",
+          "url": "https://youtube.com/shorts/HEuC9tVUuxE",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-17",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-17",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 4.8 | הגדרה ברקורסיה",
       "ready": true
     }
