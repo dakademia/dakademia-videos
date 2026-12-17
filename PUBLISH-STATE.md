@@ -82,4 +82,4 @@
 | `discrete-math/u04-e06` | בדידה 4.6 \| אינדוקציה שלמה | [✅](https://youtube.com/shorts/xve_AbBlNXQ) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u04-e07` | בדידה 4.7 \| עקרון המינימום | [✅](https://youtube.com/shorts/q_AaFtrPsf0) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u04-e08` | בדידה 4.8 \| הגדרה ברקורסיה | [✅](https://youtube.com/shorts/HEuC9tVUuxE) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u04-e09` | בדידה 4.9 \| סדרת פיבונאצ'י | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u04-e09` | בדידה 4.9 \| סדרת פיבונאצ'י | [✅](https://youtube.com/shorts/_wRtjZKXK2I) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
