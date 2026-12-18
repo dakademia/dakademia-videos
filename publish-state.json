@@ -1593,7 +1593,25 @@
       "ready": true
     },
     "discrete-math/u05-e02": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-18",
+          "at": "2026-12-18T18:04:45Z",
+          "url": "https://youtube.com/shorts/JqtCSh5RoJs",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-18",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-18",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 5.2 | קבוצות המספרים וקטעים",
       "ready": true
     }
