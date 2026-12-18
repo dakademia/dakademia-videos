@@ -85,3 +85,4 @@
 | `discrete-math/u04-e09` | בדידה 4.9 \| סדרת פיבונאצ'י | [✅](https://youtube.com/shorts/_wRtjZKXK2I) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u04-e10` | בדידה 4.10 \| כמה מקרי בסיס בהוכחה על סדרה רקורסיבית? | [✅](https://youtube.com/shorts/B92y2zeYRIE) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u04-e11` | בדידה 4.11 \| שבירות בחפיסת שוקולד | [✅](https://youtube.com/shorts/hBR-RozU9gE) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u04-e99` | בדידה ★ \| סיכום אינדוקציה ורקורסיה | ⬜ | ⬜ | ⬜ |  |
