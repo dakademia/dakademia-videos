@@ -1,0 +1,37 @@
+{
+  "course": "discrete-math",
+  "unit": 5,
+  "episode": 2,
+  "file": "u05-e02.mp4",
+  "url": null,
+  "keyword": "קטע",
+  "question": "כמה מספרים יש בקטע [1,3]?",
+  "question_source": null,
+  "youtube": {
+    "title": "בדידה 5.2 | קבוצות המספרים וקטעים #shorts",
+    "description": "כמה מספרים יש בקטע [1,3]? רוב הסטודנטים עונים מהר, ויש פה מלכודת.\n\nבסרטון רואים מה זה קטע על ציר המספרים, למה [1,3] מכיל את כל המספרים הממשיים ולא רק את השלמים, ומה ההבדל בין סוגריים מרובעים לעגולים.\n\n#דקדמיה #בדידה #קטע #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "קטע",
+      "מתמטיקה בדידה",
+      "קבוצות המספרים",
+      "מספרים ממשיים",
+      "סימון קטעים"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 97.5,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}

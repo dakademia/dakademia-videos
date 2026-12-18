@@ -88,3 +88,4 @@
 | `discrete-math/u04-e99` | בדידה ★ \| סיכום אינדוקציה ורקורסיה | [✅](https://youtube.com/shorts/Rk_Jy0QsmyM) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e00` | בדידה 5.0 \| קבוצות וחברים משותפים | [✅](https://youtube.com/shorts/ydT0ktOQkSU) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e01` | בדידה 5.1 \| קבוצה ואיבר | [✅](https://youtube.com/shorts/2WqGQeQLRGk) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u05-e02` | בדידה 5.2 \| קבוצות המספרים וקטעים | ⬜ | ⬜ | ⬜ |  |
