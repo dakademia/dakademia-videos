@@ -1570,7 +1570,25 @@
       "ready": true
     },
     "discrete-math/u05-e01": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-18",
+          "at": "2026-12-18T15:09:00Z",
+          "url": "https://youtube.com/shorts/2WqGQeQLRGk",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-18",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-18",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה 5.1 | קבוצה ואיבר",
       "ready": true
     }
