@@ -1524,7 +1524,25 @@
       "ready": true
     },
     "discrete-math/u04-e99": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-18",
+          "at": "2026-12-18T08:57:07Z",
+          "url": "https://youtube.com/shorts/Rk_Jy0QsmyM",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-18",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-18",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה ★ | סיכום אינדוקציה ורקורסיה",
       "ready": true
     }
