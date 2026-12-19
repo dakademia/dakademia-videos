@@ -1,0 +1,37 @@
+{
+  "course": "discrete-math",
+  "unit": 5,
+  "episode": 3,
+  "file": "u05-e03.mp4",
+  "url": null,
+  "keyword": "קבוצה ריקה",
+  "question": "מה ההבדל בין ∅ לבין {∅}?",
+  "question_source": null,
+  "youtube": {
+    "title": "כמה איברים יש בקבוצה {∅}? | בדידה 5.3 #shorts",
+    "description": "מה ההבדל בין ∅ לבין {∅}? רוב הסטודנטים עונים מהר, ויש פה מלכודת.\n\nבסרטון רואים מה זו קבוצה ריקה, מה הגודל של קבוצה, ולמה לקבוצה {∅} יש איבר אחד ולא אפס.\n\nכמה איברים יש בקבוצה {∅}? כתבו בתגובות מה יצא לכם.\n\n#דקדמיה #בדידה #קבוצהריקה #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "קבוצה ריקה",
+      "מתמטיקה בדידה",
+      "גודל קבוצה",
+      "איבר של קבוצה",
+      "סימון קבוצות"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 98.5,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
