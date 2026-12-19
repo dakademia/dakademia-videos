@@ -89,4 +89,4 @@
 | `discrete-math/u05-e00` | בדידה 5.0 \| קבוצות וחברים משותפים | [✅](https://youtube.com/shorts/ydT0ktOQkSU) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e01` | בדידה 5.1 \| קבוצה ואיבר | [✅](https://youtube.com/shorts/2WqGQeQLRGk) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e02` | בדידה 5.2 \| קבוצות המספרים וקטעים | [✅](https://youtube.com/shorts/JqtCSh5RoJs) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u05-e03` | כמה איברים יש בקבוצה {∅}? \| בדידה 5.3 | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u05-e03` | כמה איברים יש בקבוצה {∅}? \| בדידה 5.3 | [✅](https://youtube.com/shorts/nSnZxzHz338) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
