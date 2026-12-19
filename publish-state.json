@@ -1639,7 +1639,25 @@
       "ready": true
     },
     "discrete-math/u05-e04": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-19",
+          "at": "2026-12-19T14:22:09Z",
+          "url": "https://youtube.com/shorts/H_z5QygoL0g",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-19",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-19",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "האם {1,2,2,3} ו-{3,2,1} הן אותה קבוצה? | בדידה 5.4",
       "ready": true
     }

@@ -90,4 +90,4 @@
 | `discrete-math/u05-e01` | בדידה 5.1 \| קבוצה ואיבר | [✅](https://youtube.com/shorts/2WqGQeQLRGk) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e02` | בדידה 5.2 \| קבוצות המספרים וקטעים | [✅](https://youtube.com/shorts/JqtCSh5RoJs) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e03` | כמה איברים יש בקבוצה {∅}? \| בדידה 5.3 | [✅](https://youtube.com/shorts/nSnZxzHz338) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u05-e04` | האם {1,2,2,3} ו-{3,2,1} הן אותה קבוצה? \| בדידה 5.4 | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u05-e04` | האם {1,2,2,3} ו-{3,2,1} הן אותה קבוצה? \| בדידה 5.4 | [✅](https://youtube.com/shorts/H_z5QygoL0g) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
