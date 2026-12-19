@@ -1,0 +1,36 @@
+{
+  "course": "discrete-math",
+  "unit": 5,
+  "episode": 6,
+  "file": "u05-e06.mp4",
+  "url": null,
+  "keyword": "תת-קבוצה ממש",
+  "question": "האם {1,2,3} ⊆ {1,2,3}?",
+  "question_source": null,
+  "youtube": {
+    "title": "האם {1,2,3} ⊆ {1,2,3}? | בדידה 5.6 #shorts",
+    "description": "האם {1,2,3} ⊆ {1,2,3}? רוב הסטודנטים עונים מהר, ויש פה מלכודת.\n\nבסרטון רואים מהי תת-קבוצה ממש, מה ההבדל בינה לבין תת-קבוצה, ומתי קבוצה אינה תת-קבוצה של קבוצה אחרת.\n\nכתבו בתגובות מה יצא לכם.\n\n#דקדמיה #בדידה #תתקבוצהממש #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "תת-קבוצה ממש",
+      "מתמטיקה בדידה",
+      "הכלה",
+      "קבוצות"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 97.5,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
