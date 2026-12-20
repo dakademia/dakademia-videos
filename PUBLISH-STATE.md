@@ -92,4 +92,4 @@
 | `discrete-math/u05-e03` | כמה איברים יש בקבוצה {∅}? \| בדידה 5.3 | [✅](https://youtube.com/shorts/nSnZxzHz338) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e04` | האם {1,2,2,3} ו-{3,2,1} הן אותה קבוצה? \| בדידה 5.4 | [✅](https://youtube.com/shorts/H_z5QygoL0g) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e05` | האם {1,2} ∈ {1,2,3}? \| בדידה 5.5 | [✅](https://youtube.com/shorts/FDgEbm31udw) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u05-e06` | האם {1,2,3} ⊆ {1,2,3}? \| בדידה 5.6 | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u05-e06` | האם {1,2,3} ⊆ {1,2,3}? \| בדידה 5.6 | [✅](https://youtube.com/shorts/T4VV-pPppds) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |

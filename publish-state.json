@@ -1685,7 +1685,25 @@
       "ready": true
     },
     "discrete-math/u05-e06": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-20",
+          "at": "2026-12-20T08:19:34Z",
+          "url": "https://youtube.com/shorts/T4VV-pPppds",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-20",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-20",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "האם {1,2,3} ⊆ {1,2,3}? | בדידה 5.6",
       "ready": true
     }
