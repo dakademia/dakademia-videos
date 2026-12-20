@@ -1706,6 +1706,11 @@
       },
       "title": "האם {1,2,3} ⊆ {1,2,3}? | בדידה 5.6",
       "ready": true
+    },
+    "discrete-math/u05-e07": {
+      "platforms": {},
+      "title": "האם {x∈ℤ | x²=4} = {2}? | בדידה 5.7",
+      "ready": true
     }
   }
 }
