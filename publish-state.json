@@ -1754,7 +1754,25 @@
       "ready": true
     },
     "discrete-math/u05-e09": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-20",
+          "at": "2026-12-20T18:01:03Z",
+          "url": "https://youtube.com/shorts/m8ExwA8Norg",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-20",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-20",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "מה זה A∩B כש-A={1,2,3} ו-B={3,4}? | בדידה 5.9",
       "ready": true
     }
