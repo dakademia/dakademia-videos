@@ -1731,7 +1731,25 @@
       "ready": true
     },
     "discrete-math/u05-e08": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-20",
+          "at": "2026-12-20T15:22:12Z",
+          "url": "https://youtube.com/shorts/_7528Koe_ck",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-20",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-20",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "כמה איברים יש ב-P({1,2,3})? | בדידה 5.8",
       "ready": true
     }
