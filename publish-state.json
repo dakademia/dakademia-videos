@@ -1729,6 +1729,11 @@
       },
       "title": "האם {x∈ℤ | x²=4} = {2}? | בדידה 5.7",
       "ready": true
+    },
+    "discrete-math/u05-e08": {
+      "platforms": {},
+      "title": "כמה איברים יש ב-P({1,2,3})? | בדידה 5.8",
+      "ready": true
     }
   }
 }
