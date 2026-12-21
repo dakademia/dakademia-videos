@@ -1,0 +1,40 @@
+{
+  "course": "discrete-math",
+  "unit": 5,
+  "episode": 13,
+  "file": "u05-e13.mp4",
+  "url": null,
+  "keyword": "חוק דה-מורגן",
+  "question": "איך פותחים סוגריים ב-(A∪B)ᶜ?",
+  "question_source": null,
+  "youtube": {
+    "title": "איך פותחים סוגריים ב-(A∪B)ᶜ? | בדידה 5.13 #shorts",
+    "description": "איך פותחים סוגריים ב-(A∪B)ᶜ? הצעה מפתה היא Aᶜ∪Bᶜ, ויש פה מלכודת.\n\nבסרטון רואים את חוק דה-מורגן בקבוצות: המשלים של איחוד הוא חיתוך המשלימים, בדיאגרמת ון.\n\nכתבו בתגובות מה יצא לכם.\n\n#דקדמיה #בדידה #חוקדהמורגן #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "חוק דה-מורגן",
+      "מתמטיקה בדידה",
+      "דה מורגן",
+      "משלים",
+      "איחוד",
+      "חיתוך",
+      "דיאגרמת ון",
+      "קבוצות"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 99.0,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
