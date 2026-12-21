@@ -1,0 +1,38 @@
+{
+  "course": "discrete-math",
+  "unit": 5,
+  "episode": 10,
+  "file": "u05-e10.mp4",
+  "url": null,
+  "keyword": "הפרש קבוצות",
+  "question": "מה זה הפרש בין קבוצות A∖B?",
+  "question_source": null,
+  "youtube": {
+    "title": "כמה איברים יש ב-A∖B כש-A={1,2,3} ו-B={2,5}? | בדידה 5.10 #shorts",
+    "description": "מה זה הפרש בין קבוצות A∖B? רוב הסטודנטים מחסרים את הגדלים, ויש פה מלכודת.\n\nבסרטון רואים מה זה הפרש קבוצות A∖B, מה זה משלים Aᶜ ומה זו קבוצה אוניברסלית U, בדיאגרמת ון.\n\nכמה איברים יש ב-A∖B כש-A={1,2,3} ו-B={2,5}? כתבו בתגובות מה יצא לכם.\n\n#דקדמיה #בדידה #הפרשקבוצות #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "הפרש קבוצות",
+      "מתמטיקה בדידה",
+      "משלים",
+      "קבוצה אוניברסלית",
+      "דיאגרמת ון",
+      "קבוצות"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 96.5,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
