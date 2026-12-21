@@ -1846,7 +1846,25 @@
       "ready": true
     },
     "discrete-math/u05-e13": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-21",
+          "at": "2026-12-21T17:55:55Z",
+          "url": "https://youtube.com/shorts/mcwDlMxFbZQ",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-21",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-21",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "איך פותחים סוגריים ב-(A∪B)ᶜ? | בדידה 5.13",
       "ready": true
     }
