@@ -1800,7 +1800,25 @@
       "ready": true
     },
     "discrete-math/u05-e11": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-21",
+          "at": "2026-12-21T12:19:15Z",
+          "url": "https://youtube.com/shorts/mRd0Cql16Us",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-21",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-21",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "אם A⊆B, מה זה A∩B? | בדידה 5.11",
       "ready": true
     }
