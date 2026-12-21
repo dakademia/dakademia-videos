@@ -1798,6 +1798,11 @@
       },
       "title": "כמה איברים יש ב-A∖B כש-A={1,2,3} ו-B={2,5}? | בדידה 5.10",
       "ready": true
+    },
+    "discrete-math/u05-e11": {
+      "platforms": {},
+      "title": "אם A⊆B, מה זה A∩B? | בדידה 5.11",
+      "ready": true
     }
   }
 }
