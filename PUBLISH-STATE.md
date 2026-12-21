@@ -98,3 +98,4 @@
 | `discrete-math/u05-e09` | מה זה A∩B כש-A={1,2,3} ו-B={3,4}? \| בדידה 5.9 | [✅](https://youtube.com/shorts/m8ExwA8Norg) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e10` | כמה איברים יש ב-A∖B כש-A={1,2,3} ו-B={2,5}? \| בדידה 5.10 | [✅](https://youtube.com/shorts/LzXVpKQZmbA) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e11` | אם A⊆B, מה זה A∩B? \| בדידה 5.11 | [✅](https://youtube.com/shorts/mRd0Cql16Us) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u05-e12` | איך פותחים סוגריים ב-A∩(B∪C)? \| בדידה 5.12 | ⬜ | ⬜ | ⬜ |  |

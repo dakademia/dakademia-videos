@@ -1821,6 +1821,11 @@
       },
       "title": "אם A⊆B, מה זה A∩B? | בדידה 5.11",
       "ready": true
+    },
+    "discrete-math/u05-e12": {
+      "platforms": {},
+      "title": "איך פותחים סוגריים ב-A∩(B∪C)? | בדידה 5.12",
+      "ready": true
     }
   }
 }
