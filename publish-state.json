@@ -1869,7 +1869,25 @@
       "ready": true
     },
     "discrete-math/u05-e14": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-22",
+          "at": "2026-12-22T09:21:46Z",
+          "url": "https://youtube.com/shorts/bSkPxrgKTlU",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-22",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-22",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "מה ההפרש הסימטרי של {1,2,3} ו-{3,4,5}? | בדידה 5.14",
       "ready": true
     }

@@ -100,4 +100,4 @@
 | `discrete-math/u05-e11` | אם A⊆B, מה זה A∩B? \| בדידה 5.11 | [✅](https://youtube.com/shorts/mRd0Cql16Us) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e12` | איך פותחים סוגריים ב-A∩(B∪C)? \| בדידה 5.12 | [✅](https://youtube.com/shorts/aHFjZ5pB-w0) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e13` | איך פותחים סוגריים ב-(A∪B)ᶜ? \| בדידה 5.13 | [✅](https://youtube.com/shorts/mcwDlMxFbZQ) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u05-e14` | מה ההפרש הסימטרי של {1,2,3} ו-{3,4,5}? \| בדידה 5.14 | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u05-e14` | מה ההפרש הסימטרי של {1,2,3} ו-{3,4,5}? \| בדידה 5.14 | [✅](https://youtube.com/shorts/bSkPxrgKTlU) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
