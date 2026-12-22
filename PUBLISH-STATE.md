@@ -102,3 +102,4 @@
 | `discrete-math/u05-e13` | איך פותחים סוגריים ב-(A∪B)ᶜ? \| בדידה 5.13 | [✅](https://youtube.com/shorts/mcwDlMxFbZQ) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e14` | מה ההפרש הסימטרי של {1,2,3} ו-{3,4,5}? \| בדידה 5.14 | [✅](https://youtube.com/shorts/bSkPxrgKTlU) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u05-e15` | ברכבת בלי תחנה אחרונה: מי מגיע לכל התחנות? \| בדידה 5.15 | [✅](https://youtube.com/shorts/QkYJcFfxx7U) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u05-e99` | בדידה ★ \| סיכום קבוצות ופעולות על קבוצות | ⬜ | ⬜ | ⬜ |  |
