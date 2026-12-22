@@ -1915,7 +1915,25 @@
       "ready": true
     },
     "discrete-math/u05-e99": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-22",
+          "at": "2026-12-22T15:17:36Z",
+          "url": "https://youtube.com/shorts/x2LJxH_7gQs",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-22",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-22",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה ★ | סיכום קבוצות ופעולות על קבוצות",
       "ready": true
     }
