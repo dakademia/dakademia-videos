@@ -1,0 +1,39 @@
+{
+  "course": "discrete-math",
+  "unit": 6,
+  "episode": 1,
+  "file": "u06-e01-v2.mp4",
+  "url": null,
+  "keyword": "זוג סדור",
+  "question": "מה ההבדל בין זוג סדור לקבוצה?",
+  "question_source": null,
+  "youtube": {
+    "title": "שני כרטיסים, אותם מספרים: אותו כיסא? | בדידה 6.1 #shorts",
+    "description": "מה ההבדל בין זוג סדור לקבוצה? שני כרטיסים לקולנוע עם אותם מספרים בסדר הפוך נראים כמו אותו כיסא, ויש פה מלכודת.\n\nבסרטון רואים מה זה זוג סדור, מתי שני זוגות סדורים שווים ומה זו n-יה.\n\nשני כרטיסים, אותם מספרים: אותו כיסא? כתבו בתגובות מה יצא לכם.\n\n#דקדמיה #בדידה #זוגסדור #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "זוג סדור",
+      "מתמטיקה בדידה",
+      "n-יה",
+      "זוגות סדורים",
+      "קבוצות",
+      "מכפלה קרטזית",
+      "יחסים"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 95.5,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
