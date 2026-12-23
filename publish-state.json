@@ -1989,7 +1989,25 @@
       "ready": true
     },
     "discrete-math/u06-e02": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-23",
+          "at": "2026-12-23T14:20:52Z",
+          "url": "https://youtube.com/shorts/US38UOBc_60",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-23",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-23",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "כמה איברים יש במכפלה קרטזית? | בדידה 6.2",
       "ready": true
     }
