@@ -2012,7 +2012,25 @@
       "ready": true
     },
     "discrete-math/u06-e03": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-23",
+          "at": "2026-12-23T17:23:48Z",
+          "url": "https://youtube.com/shorts/3m1A1DKftjU",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-23",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-23",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "שלושה כדורי גלידה ואין גביע: כמה זוגות? | בדידה 6.3",
       "ready": true
     }
