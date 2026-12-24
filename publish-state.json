@@ -2056,7 +2056,25 @@
       "ready": true
     },
     "discrete-math/u06-e05": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-24",
+          "at": "2026-12-24T14:21:02Z",
+          "url": "https://youtube.com/shorts/OT9T5_8MjtQ",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-24",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-24",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "כל אחד צילם רק סלפי. היחס ריק? | בדידה 6.5",
       "ready": true
     }

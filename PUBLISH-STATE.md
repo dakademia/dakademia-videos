@@ -109,4 +109,4 @@
 | `discrete-math/u06-e02` | כמה איברים יש במכפלה קרטזית? \| בדידה 6.2 | [✅](https://youtube.com/shorts/US38UOBc_60) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u06-e03` | שלושה כדורי גלידה ואין גביע: כמה זוגות? \| בדידה 6.3 | [✅](https://youtube.com/shorts/3m1A1DKftjU) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u06-e04` | דן נשאר בלי כלב, זה עדיין יחס? \| בדידה 6.4 | [✅](https://youtube.com/shorts/z4OJLYUPYn4) | ➖ | ➖ | youtube: uploaded by the cloud workflow |
-| `discrete-math/u06-e05` | כל אחד צילם רק סלפי. היחס ריק? \| בדידה 6.5 | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u06-e05` | כל אחד צילם רק סלפי. היחס ריק? \| בדידה 6.5 | [✅](https://youtube.com/shorts/OT9T5_8MjtQ) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
