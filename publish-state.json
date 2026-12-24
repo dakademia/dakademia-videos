@@ -2035,7 +2035,16 @@
       "ready": true
     },
     "discrete-math/u06-e04": {
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-24"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-24"
+        }
+      },
       "title": "דן נשאר בלי כלב, זה עדיין יחס? | בדידה 6.4",
       "ready": true
     }

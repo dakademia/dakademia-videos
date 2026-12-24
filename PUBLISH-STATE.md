@@ -108,4 +108,4 @@
 | `discrete-math/u06-e01-v2` | שני כרטיסים, אותם מספרים: אותו כיסא? \| בדידה 6.1 | [✅](https://youtube.com/shorts/1TMsDci7KGc) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u06-e02` | כמה איברים יש במכפלה קרטזית? \| בדידה 6.2 | [✅](https://youtube.com/shorts/US38UOBc_60) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u06-e03` | שלושה כדורי גלידה ואין גביע: כמה זוגות? \| בדידה 6.3 | [✅](https://youtube.com/shorts/3m1A1DKftjU) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u06-e04` | דן נשאר בלי כלב, זה עדיין יחס? \| בדידה 6.4 | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u06-e04` | דן נשאר בלי כלב, זה עדיין יחס? \| בדידה 6.4 | ⬜ | ➖ | ➖ |  |
