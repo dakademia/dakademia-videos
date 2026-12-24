@@ -2079,7 +2079,25 @@
       "ready": true
     },
     "discrete-math/u06-e06": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-24",
+          "at": "2026-12-24T17:18:12Z",
+          "url": "https://youtube.com/shorts/3DEfGmTaYKg",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-24",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-24",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "מה היחס ההופכי של ״העביר כסף״? | בדידה 6.6",
       "ready": true
     }
