@@ -1,0 +1,36 @@
+{
+  "course": "discrete-math",
+  "unit": 6,
+  "episode": 7,
+  "file": "u06-e07.mp4",
+  "url": null,
+  "keyword": "הרכבת יחסים",
+  "question": "איך מחשבים הרכבה של שני יחסים, ומה נכתב קודם ב-S∘R?",
+  "question_source": null,
+  "youtube": {
+    "title": "R∘S או S∘R: איזו הרכבה מביאה מאילת לתל אביב? | בדידה 6.7 #shorts",
+    "description": "איך מחשבים הרכבה של שני יחסים, ומה נכתב קודם ב-S∘R? יש פה מלכודת, וכדאי לחשוב לפני שעונים.\n\nבסרטון רואים מה זה הרכבת יחסים, מה זה איבר ביניים, ואיזה יחס פועל ראשון כשכותבים S∘R.\n\nR∘S או S∘R: איזו הרכבה מביאה מאילת לתל אביב? כתבו בתגובות מה יצא לכם.\n\n#דקדמיה #בדידה #הרכבתיחסים #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "הרכבת יחסים",
+      "מתמטיקה בדידה",
+      "הרכבה",
+      "יחסים"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "script_score": {
+    "total": 96.0,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
