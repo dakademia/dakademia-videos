@@ -2043,6 +2043,13 @@
         "tiktok": {
           "status": "skipped",
           "date": "2026-12-24"
+        },
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-24",
+          "at": "2026-12-24T11:25:21Z",
+          "url": "https://youtube.com/shorts/z4OJLYUPYn4",
+          "note": "uploaded by the cloud workflow"
         }
       },
       "title": "דן נשאר בלי כלב, זה עדיין יחס? | בדידה 6.4",
