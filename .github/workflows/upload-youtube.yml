@@ -1,4 +1,5 @@
 name: Upload to YouTube
+run-name: "Upload ${{ inputs.video }}${{ inputs.dry_run && ' (dry run)' || '' }}"          # lets a producer find its own run (pipeline/cloud.py)
 
 # One tap from the GitHub mobile app (Actions > Upload to YouTube > Run workflow), or triggered by a Claude thread
 # after the owner approves in chat. Publishes ONE delivered video from `dev` to YouTube (public, not made for kids,

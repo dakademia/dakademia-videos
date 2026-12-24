@@ -1,4 +1,5 @@
 name: Narration (Gemini voice)
+run-name: "Narration ${{ inputs.video }}"          # lets a producer find its own run (pipeline/cloud.py)
 
 # Stage 4 of the Dakademia pipeline in the cloud: runs `pipeline/voice.py` on work/<video>/ (script.json already on `dev`).
 # ONE Gemini request for the whole script, then Whisper word alignment, pause injection and the voice rules check;
@@ -29,7 +30,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: narration
+  group: narration-${{ inputs.video }}      # per video: with one shared group GitHub cancels a waiting run when a third one is queued
   cancel-in-progress: false
 
 jobs:
