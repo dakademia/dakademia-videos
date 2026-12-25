@@ -111,7 +111,7 @@
 | `discrete-math/u06-e04` | דן נשאר בלי כלב, זה עדיין יחס? \| בדידה 6.4 | [✅](https://youtube.com/shorts/z4OJLYUPYn4) | ➖ | ➖ | youtube: uploaded by the cloud workflow |
 | `discrete-math/u06-e05` | כל אחד צילם רק סלפי. היחס ריק? \| בדידה 6.5 | [✅](https://youtube.com/shorts/OT9T5_8MjtQ) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u06-e06` | מה היחס ההופכי של ״העביר כסף״? \| בדידה 6.6 | [✅](https://youtube.com/shorts/3DEfGmTaYKg) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u06-e07` | R∘S או S∘R: איזו הרכבה מביאה מאילת לתל אביב? \| בדידה 6.7 | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u06-e07` | R∘S או S∘R: איזו הרכבה מביאה מאילת לתל אביב? \| בדידה 6.7 | [✅](https://youtube.com/shorts/uFcp3d7urhI) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u06-e08` | אם לא רפלקסיבי, אז אנטי-רפלקסיבי? \| בדידה 6.8 | ⬜ | ⬜ | ⬜ |  |
 | `discrete-math/u06-e09` | שלוש מסירות בכדור: האם היחס סימטרי? \| תכונות של יחסים \| בדידה 6.9 | ⬜ | ⬜ | ⬜ |  |
 | `discrete-math/u06-e10` | היחס סימטרי. האם הוא גם אנטי-סימטרי? \| תכונות של יחסים \| בדידה 6.10 | ⬜ | ⬜ | ⬜ |  |
