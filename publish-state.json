@@ -2148,7 +2148,25 @@
       "ready": true
     },
     "discrete-math/u06-e09": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-25",
+          "at": "2026-12-25T14:08:25Z",
+          "url": "https://youtube.com/shorts/8u5Trp486RY",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-25",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-25",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "שלוש מסירות בכדור: האם היחס סימטרי? | תכונות של יחסים | בדידה 6.9",
       "ready": true
     },
