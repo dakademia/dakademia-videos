@@ -18,7 +18,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: automerge-dev
+  group: automerge-dev-${{ github.event.pull_request.number || 'all' }}      # one per PR: with one shared group a third event cancels the waiting one, and its PR stays open
   cancel-in-progress: false
 
 jobs:
