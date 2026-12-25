@@ -9,6 +9,7 @@ run-name: "Upload ${{ inputs.video }}${{ inputs.dry_run && ' (dry run)' || '' }}
 # plus tiktok-token.enc made once by the workflow `TikTok login`).
 # Release rule (owner 2026-11-26): a script score of 95+ in the video's json releases it without the owner; otherwise tick owner_approved.
 # At most one upload per hour, 10:00-21:00 Israel time (publish_cloud.py refuses otherwise).
+# Videos of a course with an order.json (discrete-math) and the pilots go to YouTube only through the workflow "Pilot queue".
 # Rules and secret setup: dakademia/skills, daki-dakademia/PUBLISHING-DAKI.md, section "Cloud upload".
 
 on:
@@ -66,8 +67,14 @@ jobs:
       - name: Check inputs
         env:
           VIDEO: ${{ inputs.video }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          PLATFORMS: ${{ inputs.platforms }}
         run: |
           echo "$VIDEO" | grep -Eq '^[a-z0-9-]+/u[0-9]{2}-e[0-9]{2}(-v[0-9]+)?$' || { echo "bad video name"; exit 1; }
+          # the queue claims every upload, so one that broke off is never sent twice; this workflow has no claim
+          if [[ "$DRY_RUN" != "true" && "$PLATFORMS" == *youtube* && "$VIDEO" =~ ^(discrete-math|pilots)/ ]]; then
+            echo "REFUSED: the workflow 'Pilot queue' uploads this to YouTube by itself, in course order. Run that one instead."; exit 1
+          fi
 
       - name: Check out videos repo (dev)
         uses: actions/checkout@v4
