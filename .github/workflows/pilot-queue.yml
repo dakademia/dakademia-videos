@@ -4,11 +4,14 @@ name: Pilot queue
 # The owner approved each video with its exact title and description in chat (2026-12-25); nothing else may be added to the queue.
 # Every guard of the normal upload stays on: 10:00-21:00 Israel, 60 minutes between uploads, the day's cap, never twice.
 # pilots/claim.json is pushed before the upload and removed after it is recorded: an upload whose end is unknown stops the queue.
-# Rules: dakademia/skills, daki-dakademia/PUBLISHING-DAKI.md, section "Pilot queue". To stop the queue: disable this workflow, or empty "videos".
+# Rules: dakademia/skills, daki-dakademia/PUBLISHING-DAKI.md, section "Pilot queue". To stop the queue: empty "videos" (disabling this workflow alone keeps the day's places reserved).
 
 on:
+  workflow_run:                     # after every upload of an episode; a pilot upload starts the next look itself (job `next`)
+    workflows: ['Upload to YouTube']
+    types: [completed]
   schedule:
-    - cron: '4,34 7-18 * * *'     # every half hour of 10:00-21:00 Israel, summer and winter; the script decides
+    - cron: '4,34 7-18 * * *'     # also the upload window's clock; GitHub skips most ticks, so it is only the second way in
   workflow_dispatch:
     inputs:
       dry_run:
@@ -23,9 +26,14 @@ permissions:
 jobs:
   # Decides without the upload group: GitHub keeps one waiting run per group and cancels an older one, so a tick with nothing to do
   # must never stand in line with a normal upload.
+  # It waits up to 200 minutes for a slot that is near. A newer run takes over from one that is still waiting.
   look:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'workflow_dispatch' && github.event.workflow_run.head_repository.full_name == github.repository)
+    concurrency:
+      group: pilot-look-${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+      cancel-in-progress: true
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 355
     permissions:
       contents: read
     outputs:
@@ -56,9 +64,21 @@ jobs:
         id: pick
         env:
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          FROM_DRY: ${{ github.event_name == 'workflow_run' && contains(github.event.workflow_run.display_title, '(dry run)') }}
         run: |
           set -euo pipefail
-          out=$(python3 skills/daki-dakademia/pipeline/pilot_queue.py pick --videos-dir videos) || { echo "$out"; echo "$out" >> "$GITHUB_STEP_SUMMARY"; exit 1; }
+          look() { out=$(python3 skills/daki-dakademia/pipeline/pilot_queue.py pick --videos-dir videos --wait-max 200) || { echo "$out"; echo "$out" >> "$GITHUB_STEP_SUMMARY"; exit 1; }; }
+          if [ "$FROM_DRY" = "true" ]; then      # the real upload of that episode follows its dry run within seconds: let it go first
+            sleep 300; git -C videos fetch -q --depth 1 origin dev && git -C videos reset -q --hard FETCH_HEAD
+          fi
+          look
+          for i in 1 2; do                       # the records can change while waiting, so it looks again
+            read -r word min _ <<<"$out"
+            if [ "$word" != "LATER" ] || [ "$DRY_RUN" = "true" ]; then break; fi
+            echo "$out"; sleep $((min * 60 + 15))
+            git -C videos fetch -q --depth 1 origin dev && git -C videos reset -q --hard FETCH_HEAD
+            look
+          done
           echo "$out" | tee -a "$GITHUB_STEP_SUMMARY"
           name=$(sed -n 's/^NAME //p' <<<"$out")
           if [ "$DRY_RUN" = "true" ]; then     # a check looks at the first video of the queue that is not up yet, whatever the hour
@@ -80,6 +100,8 @@ jobs:
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    outputs:
+      up: ${{ steps.record.outcome == 'success' && steps.upload.outcome == 'success' }}
     steps:
       - name: Check out the records (dev), without the videos
         uses: actions/checkout@v4
@@ -170,6 +192,7 @@ jobs:
           python -u skills/daki-dakademia/pipeline/publish_cloud.py "${args[@]}" 2>&1 | tee upload.log
 
       - name: Record the result on dev
+        id: record
         if: ${{ always() && steps.pick.outputs.name != '' && steps.pick.outputs.dry != 'true' && steps.upload.outcome != 'skipped' }}
         env:
           VIDEO: ${{ steps.pick.outputs.name }}
@@ -202,3 +225,16 @@ jobs:
             sleep 5
           done
           exit 1
+
+  # A pilot went up and was recorded: start the look for the next slot of today, so the queue does not depend on GitHub's clock.
+  next:
+    needs: pilot
+    if: needs.pilot.outputs.up == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pilot-queue.yml --repo "$GITHUB_REPOSITORY" --ref dev -f dry_run=false
