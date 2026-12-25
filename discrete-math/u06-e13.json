@@ -34,5 +34,11 @@
     "pass": true,
     "type": "lesson",
     "rubric": ""
+  },
+  "look": {
+    "style": "object",
+    "object": "שלוש בובות עץ חרוטות בשלושה גבהים וכובע צמר שקופץ מראש לראש",
+    "pictures": 554,
+    "mp4_sha256": "2374d98e94cca87dc54dce7c6aadc72b33653f474850772bd050fd00f5b2c1fa"
   }
 }
