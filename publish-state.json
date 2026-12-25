@@ -2171,7 +2171,25 @@
       "ready": true
     },
     "discrete-math/u06-e11": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-25",
+          "at": "2026-12-25T16:10:31Z",
+          "url": "https://youtube.com/shorts/GAkFLhIME2I",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-25",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-25",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "לייק תמורת לייק: האם היחס טרנזיטיבי? | תכונות של יחסים | בדידה 6.11",
       "ready": true
     },
