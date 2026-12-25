@@ -2261,7 +2261,25 @@
       "ready": true
     },
     "discrete-math/u06-e12": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-25",
+          "at": "2026-12-25T17:11:40Z",
+          "url": "https://youtube.com/shorts/gBkEeC09kB8",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-25",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-25",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "אלכסון מלא באחדות: האם היחס רפלקסיבי? | תכונות של יחסים | בדידה 6.12",
       "ready": true
     }
