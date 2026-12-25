@@ -2143,6 +2143,28 @@
       "platforms": {},
       "title": "היחס סימטרי. האם הוא גם אנטי-סימטרי? | תכונות של יחסים | בדידה 6.10",
       "ready": true
+    },
+    "pilots/u90-e01": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-25",
+          "at": "2026-12-25T09:20:27Z",
+          "url": "https://youtube.com/shorts/wpFvwwtUKtA",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-25",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-25",
+          "note": "not published by the cloud workflow"
+        }
+      },
+      "ready": true
     }
   }
 }
