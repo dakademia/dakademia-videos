@@ -1,7 +1,8 @@
 name: Pilot queue
 
-# Uploads the owner-approved pilot videos (pilots/queue.json) to YouTube by itself, at most one per slot of the queue.
-# The owner approved each video with its exact title and description in chat (2026-12-25); nothing else may be added to the queue.
+# The upload queue. It uploads by itself, an hour apart: the course episodes in the order of discrete-math/order.json (delivered, script
+# score 95+; never jumping over an unfinished one) and the owner-approved pilot videos (pilots/queue.json), at most one pilot per slot.
+# The owner approved each pilot with its exact title and description in chat (2026-12-25); nothing else may be added to pilots/queue.json.
 # Every guard of the normal upload stays on: 10:00-21:00 Israel, 60 minutes between uploads, the day's cap, never twice.
 # pilots/claim.json is pushed before the upload and removed after it is recorded: an upload whose end is unknown stops the queue.
 # Rules: dakademia/skills, daki-dakademia/PUBLISHING-DAKI.md, section "Pilot queue". To stop the queue: empty "videos" (disabling this workflow alone keeps the day's places reserved).
@@ -50,6 +51,7 @@ jobs:
             /PUBLISH-STATE.md
             /upload-cap-override.json
             /pilots/*.json
+            /discrete-math/*.json
 
       - name: Check out skills repo (dev)
         uses: actions/checkout@v4
@@ -72,9 +74,10 @@ jobs:
             sleep 300; git -C videos fetch -q --depth 1 origin dev && git -C videos reset -q --hard FETCH_HEAD
           fi
           look
-          for i in 1 2; do                       # the records can change while waiting, so it looks again
+          until=$((SECONDS + 13000))              # 3.6 hours in all
+          for i in 1 2 3 4 5 6 7 8; do           # the records can change while waiting, so it looks again
             read -r word min _ <<<"$out"
-            if [ "$word" != "LATER" ] || [ "$DRY_RUN" = "true" ]; then break; fi
+            if [ "$word" != "LATER" ] || [ "$DRY_RUN" = "true" ] || ((SECONDS > until)); then break; fi
             echo "$out"; sleep $((min * 60 + 15))
             git -C videos fetch -q --depth 1 origin dev && git -C videos reset -q --hard FETCH_HEAD
             look
@@ -86,9 +89,9 @@ jobs:
           import sys; sys.path.insert(0, 'skills/daki-dakademia/pipeline')
           import pilot_queue as q
           p = q.paths('videos'); s = q.load(p['state'])
-          print(next((n for n in q.load(p['queue'])['videos'] if q.NAME_RE.match(n) and not q.is_up(s, n)), ''))")
+          print(next((n for n in q.load(p['queue'])['videos'] if q.NAME_RE.match(n) and not q.is_up(s, n)), '') or q.next_episode('videos', s)[0] or '')")
           fi
-          if [ -n "$name" ]; then [[ "$name" =~ ^pilots/u90-e[0-9]{2}$ ]] || { echo "bad name"; exit 1; }; fi
+          if [ -n "$name" ]; then [[ "$name" =~ ^(pilots/u90|discrete-math/u[0-9]{2})-e[0-9]{2}(-v[0-9]+)?$ ]] || { echo "bad name"; exit 1; }; fi
           echo "name=$name" >> "$GITHUB_OUTPUT"
           echo "dry=$DRY_RUN" >> "$GITHUB_OUTPUT"
 
@@ -114,6 +117,7 @@ jobs:
             /PUBLISH-STATE.md
             /upload-cap-override.json
             /pilots/*.json
+            /discrete-math/*.json
 
       - name: Check out skills repo (dev)
         uses: actions/checkout@v4
@@ -138,9 +142,9 @@ jobs:
           import sys; sys.path.insert(0, 'skills/daki-dakademia/pipeline')
           import pilot_queue as q
           p = q.paths('videos'); s = q.load(p['state'])
-          print(next((n for n in q.load(p['queue'])['videos'] if q.NAME_RE.match(n) and not q.is_up(s, n)), ''))")
+          print(next((n for n in q.load(p['queue'])['videos'] if q.NAME_RE.match(n) and not q.is_up(s, n)), '') or q.next_episode('videos', s)[0] or '')")
           fi
-          if [ -n "$name" ]; then [[ "$name" =~ ^pilots/u90-e[0-9]{2}$ ]] || { echo "bad name"; exit 1; }; fi
+          if [ -n "$name" ]; then [[ "$name" =~ ^(pilots/u90|discrete-math/u[0-9]{2})-e[0-9]{2}(-v[0-9]+)?$ ]] || { echo "bad name"; exit 1; }; fi
           echo "name=$name" >> "$GITHUB_OUTPUT"
           echo "dry=$DRY_RUN" >> "$GITHUB_OUTPUT"
 
@@ -187,7 +191,8 @@ jobs:
           DRY_RUN: ${{ steps.pick.outputs.dry }}
         run: |
           set -euo pipefail
-          args=(--videos-dir videos --name "$VIDEO" --platforms youtube --privacy public --owner-approved --claimed)
+          args=(--videos-dir videos --name "$VIDEO" --platforms youtube --privacy public --claimed)
+          if [[ "$VIDEO" == pilots/* ]]; then args+=(--owner-approved); fi     # an episode goes up on its script score
           if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
           python -u skills/daki-dakademia/pipeline/publish_cloud.py "${args[@]}" 2>&1 | tee upload.log
 
@@ -218,7 +223,7 @@ jobs:
             ) || exit 1
             if grep -q '^YouTube: done' upload.log; then cp /tmp/mine-meta.json "videos/$VIDEO.json"; fi
             settled=0; $Q settle --videos-dir videos --name "$VIDEO" --log upload.log | tee -a "$GITHUB_STEP_SUMMARY" || settled=1
-            git -C videos add -A pilots publish-state.json PUBLISH-STATE.md
+            git -C videos add -A pilots discrete-math publish-state.json PUBLISH-STATE.md
             git -C videos diff --cached --quiet && exit $settled
             git -C videos commit -q -m "Record publish of $VIDEO"
             git -C videos push origin HEAD:dev && exit $settled
