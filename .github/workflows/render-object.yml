@@ -1,0 +1,92 @@
+name: Render object
+run-name: "Object ${{ inputs.video }} ${{ inputs.sources }} ${{ inputs.skills }}"
+
+# The 3D pictures of one chapter in the real-object look, on 8 machines side by side: every machine renders every 8th picture. Started by a
+# producer (skills repo: daki-dakademia/pipeline/object_cloud.py), which then downloads the pictures and makes the video itself.
+# The sources are a commit of this repo that holds only the chapter's scene files and word times. Nothing is committed and nothing is
+# published here. The chapter's code runs as a user of its own, without sudo, the token or the read-only checkout key.
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: 'Work folder name, e.g. u06-e13'
+        required: true
+        type: string
+      sources:
+        description: 'Commit of this repo with object/ and voice/timing.json'
+        required: true
+        type: string
+      skills:
+        description: 'Commit of the skills repo with the kit'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: object-${{ inputs.video }}      # new sources of the same chapter replace the old render
+  cancel-in-progress: true
+
+jobs:
+  pictures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: true
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - name: Check inputs
+        env:
+          VIDEO: ${{ inputs.video }}
+          SOURCES: ${{ inputs.sources }}
+          SKILLS: ${{ inputs.skills }}
+        run: |
+          [[ "$VIDEO" =~ ^u[0-9]{2}-e[0-9]{2}(-v[0-9]+)?$ ]] || { echo "bad video name"; exit 1; }
+          [[ "$SOURCES" =~ ^[0-9a-f]{40}$ && "$SKILLS" =~ ^[0-9a-f]{40}$ ]] || { echo "bad commit"; exit 1; }
+
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.sources }}
+          path: src
+          persist-credentials: false
+
+      - uses: actions/checkout@v4
+        with:
+          repository: dakademia/skills
+          ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}   # read-only deploy key of dakademia/skills (private repo)
+          ref: ${{ inputs.skills }}
+          path: skills
+          sparse-checkout: daki-dakademia/pipeline
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install Blender's packages
+        timeout-minutes: 10
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libxrender1 libxi6 libxkbcommon0 libsm6 >/dev/null
+          grep -E '^(bpy|skia-python)==' skills/daki-dakademia/pipeline/requirements.txt | sed 's/ *#.*//' > pins.txt
+          test "$(wc -l < pins.txt)" = 2
+          pip install -q -r pins.txt numpy scipy pillow soundfile
+
+      - name: Render this machine's share
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          sudo useradd --create-home render
+          sudo mkdir /r && sudo cp -r src skills /r/ && sudo rm -rf /r/src/.git /r/skills/.git && sudo chown -R render /r
+          sudo -u render env -i PATH="$PATH" LD_LIBRARY_PATH="${LD_LIBRARY_PATH:-}" HOME=/home/render \
+            python -W ignore /r/skills/daki-dakademia/pipeline/object_cloud.py /r/src --share "$PART/8"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pictures-${{ matrix.part }}
+          path: /r/src/object/build/frames/*.png
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
