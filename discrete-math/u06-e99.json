@@ -3,7 +3,7 @@
   "unit": 6,
   "episode": 99,
   "file": "u06-e99.mp4",
-  "url": null,
+  "url": "https://raw.githubusercontent.com/dakademia/dakademia-videos/6d731f01b1197347f34350d9d81743019fe78938/discrete-math/u06-e99.mp4",
   "keyword": "יחסים",
   "question": "איפה אפשר לראות את כל תכונות היחסים ביחד?",
   "question_source": null,
@@ -29,7 +29,7 @@
   },
   "published_at": null,
   "published": {
-    "youtube": "pending",
+    "youtube": "skipped",
     "instagram": "skipped",
     "tiktok": "skipped"
   },
