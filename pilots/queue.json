@@ -1,0 +1,25 @@
+{
+  "videos": {
+    "pilots/u90-e01": "faa6c0b36a75087e8df3c9c8cffea9f44cc2b6f98a8404e3574253ca2a9ca3c1",
+    "pilots/u90-e02": "bdf426cd63d514873bf33e7b592028c6f3456901a915b1e149ffce3e32e6fac2",
+    "pilots/u90-e03": "a96594313875dbdc687788b72009274171bab6b0d41a4c9bb82acf00e8438185",
+    "pilots/u90-e04": "44b1a7cdd0ec70122ac1f0dd1f2878e4a372ba8db195eeca51c6556fad2a6758",
+    "pilots/u90-e05": "4912963bd8599df390db5a3b9328c061597db7b103c232fae0869532e9d0736f",
+    "pilots/u90-e06": "c22d96d88d0467f97a9bcae1eded0dfe861f9901388365d96e60b38434cdc5aa",
+    "pilots/u90-e07": "7fada95b0d138c1ffe034cccffa891aea7e70e2d35c392fc5869fe9ceb96a6bd",
+    "pilots/u90-e08": "cc8012e7232b580ecd9fb3450b6de51e0de979554e0048396d90078cfe1c66ef",
+    "pilots/u90-e09": "9d21204edc29bc7a6d631b1a95f3e7f39258290990f1d7d586f8ba21e8326972",
+    "pilots/u90-e10": "27070d62ae6d0789de34feaec9fc73c70878b2ad2f0d7792d89e148e94732698",
+    "pilots/u90-e11": "53f2be339d94d5e29c4f6566ef81fc3f732a90c68f21c454ea6f4d23686a53b6"
+  },
+  "slots": [
+    "11:30",
+    "14:30"
+  ],
+  "slots_on": {
+    "2026-12-25": [
+      "10:00",
+      "14:30"
+    ]
+  }
+}
