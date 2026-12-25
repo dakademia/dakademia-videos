@@ -3,8 +3,8 @@ run-name: "Object ${{ inputs.video }} ${{ inputs.sources }} ${{ inputs.skills }}
 
 # The 3D pictures of one chapter in the real-object look, on 8 machines side by side: every machine renders every 8th picture. Started by a
 # producer (skills repo: daki-dakademia/pipeline/object_cloud.py), which then downloads the pictures and makes the video itself.
-# The sources are a commit of this repo that holds only the chapter's scene files and word times. Nothing is committed and nothing is
-# published here. The chapter's code runs as a user of its own, without sudo, the token or the read-only checkout key.
+# The sources are a commit of this repo that holds only the chapter's scene files and word times. Nothing is committed here. The
+# pictures wait for the producer in the prerelease `object-pictures` (its machine can't reach the storage of the artifacts); it deletes them. The chapter's code runs as a user of its own, without sudo, the token or the read-only checkout key.
 
 on:
   workflow_dispatch:
@@ -82,11 +82,43 @@ jobs:
           sudo mkdir /r && sudo cp -r src skills /r/ && sudo rm -rf /r/src/.git /r/skills/.git && sudo chown -R pictures /r
           sudo -u pictures env -i PATH="$PATH" LD_LIBRARY_PATH="${LD_LIBRARY_PATH:-}" HOME=/home/pictures \
             python -W ignore /r/skills/daki-dakademia/pipeline/object_cloud.py /r/src --share "$PART/8"
+          sudo pkill -KILL -u pictures || true          # nothing of it goes on, and only real files are taken, no links
+          mkdir pics && find /r/src/object/build/frames/ -maxdepth 1 -type f -name '*.png' -exec cp -t pics {} +
 
       - uses: actions/upload-artifact@v4
         with:
           name: pictures-${{ matrix.part }}
-          path: /r/src/object/build/frames/*.png
+          path: pics/*.png
           retention-days: 1
           compression-level: 0
           if-no-files-found: error
+
+  hand_over:
+    needs: pictures
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write          # only for the release; no code of the chapter runs in this job
+      actions: read
+    env:
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+      VIDEO: ${{ inputs.video }}
+      SOURCES: ${{ inputs.sources }}
+      SKILLS: ${{ inputs.skills }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: pictures-*
+          path: in
+      - name: Put the pictures in the prerelease object-pictures
+        run: |
+          set -euo pipefail
+          gh release view object-pictures >/dev/null 2>&1 || gh release create object-pictures --prerelease --title "Pictures (temporary)" --notes "Pictures of a chapter between its render and its video. A program puts them here and deletes them." || true
+          old=$(date -u -d '2 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh release view object-pictures --json assets --jq ".assets[]|select((.name|test(\"^$VIDEO-[0-9a-f]{12}-\")) or .createdAt < \"$old\")|.name" | while read -r n; do gh release delete-asset object-pictures "$n" -y || true; done
+          mkdir out
+          for d in in/pictures-*; do
+            (cd "$d" && find . -maxdepth 1 -type f -regextype posix-extended -regex '\./[0-9a-f]{20}\.png' -printf '%f\n' | zip -q -0 "$GITHUB_WORKSPACE/out/$VIDEO-${SOURCES:0:12}-${SKILLS:0:12}-${d##*-}.zip" -@)
+          done
+          gh release upload object-pictures out/*.zip --clobber
