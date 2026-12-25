@@ -116,5 +116,6 @@
 | `discrete-math/u06-e09` | שלוש מסירות בכדור: האם היחס סימטרי? \| תכונות של יחסים \| בדידה 6.9 | [✅](https://youtube.com/shorts/8u5Trp486RY) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u06-e10` | היחס סימטרי. האם הוא גם אנטי-סימטרי? \| תכונות של יחסים \| בדידה 6.10 | ⬜ | ⬜ | ⬜ |  |
 | `discrete-math/u06-e11` | לייק תמורת לייק: האם היחס טרנזיטיבי? \| תכונות של יחסים \| בדידה 6.11 | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u06-e12` | אלכסון מלא באחדות: האם היחס רפלקסיבי? \| תכונות של יחסים \| בדידה 6.12 | ⬜ | ⬜ | ⬜ |  |
 | `pilots/u90-e01` |  | [✅](https://youtube.com/shorts/wpFvwwtUKtA) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e02` |  | [✅](https://youtube.com/shorts/2-QhOdqgHtw) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
