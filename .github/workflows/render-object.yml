@@ -78,9 +78,9 @@ jobs:
         env:
           PART: ${{ matrix.part }}
         run: |
-          sudo useradd --create-home render
-          sudo mkdir /r && sudo cp -r src skills /r/ && sudo rm -rf /r/src/.git /r/skills/.git && sudo chown -R render /r
-          sudo -u render env -i PATH="$PATH" LD_LIBRARY_PATH="${LD_LIBRARY_PATH:-}" HOME=/home/render \
+          sudo useradd --create-home pictures
+          sudo mkdir /r && sudo cp -r src skills /r/ && sudo rm -rf /r/src/.git /r/skills/.git && sudo chown -R pictures /r
+          sudo -u pictures env -i PATH="$PATH" LD_LIBRARY_PATH="${LD_LIBRARY_PATH:-}" HOME=/home/pictures \
             python -W ignore /r/skills/daki-dakademia/pipeline/object_cloud.py /r/src --share "$PART/8"
 
       - uses: actions/upload-artifact@v4
