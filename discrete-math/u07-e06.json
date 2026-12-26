@@ -1,0 +1,48 @@
+{
+  "course": "discrete-math",
+  "unit": 7,
+  "episode": 6,
+  "file": "u07-e06.mp4",
+  "url": null,
+  "keyword": "קבוצת מנה",
+  "question": "מה זו קבוצת מנה, וכמה איברים יש בה?",
+  "question_source": null,
+  "youtube": {
+    "title": "כמה איברים יש בקבוצת המנה? | קבוצת מנה | בדידה 7.6 #shorts",
+    "description": "מה זו קבוצת מנה, וכמה איברים יש בה? יש פה מלכודת, וכדאי לחשוב לפני שעונים.\n\nבסרטון רואים מה זו קבוצת מנה וכמה מחלקות יש ב-Z_n.\n\nכמה איברים יש בקבוצת המנה? כתבו בתגובות מה יצא לכם.\n\n#דקדמיה #בדידה #קבוצתמנה #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "קבוצת מנה",
+      "מתמטיקה בדידה",
+      "Z_n",
+      "מחלקות שקילות",
+      "אינדקס"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "look": {
+    "style": "object",
+    "object": "כוסות אמייל בלי ידית שנכנסות זו בזו, ומגש עץ עגול",
+    "pictures": 1425,
+    "mp4_sha256": "1784085dd7a5ae17c6a8b6659a8990fd48ecb58f2fa88591c80f92b7b2343740"
+  },
+  "clear": {
+    "pass": true,
+    "words_sha256": "cd04880444c504d2a190bf2c670ad8aff86b4837f0b891552d8e5c6c0b57bc7a",
+    "rounds": 4
+  },
+  "script_score": {
+    "total": 95.5,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
