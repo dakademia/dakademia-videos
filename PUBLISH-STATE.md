@@ -121,6 +121,7 @@
 | `discrete-math/u06-e99` | בדידה ★ \| סיכום מכפלה קרטזית ויחסים | ➖ | ➖ | ➖ |  |
 | `discrete-math/u06-e99-v2` | בדידה ★ \| סיכום מכפלה קרטזית ויחסים | [✅](https://youtube.com/shorts/h--ChmKDfgw) | ➖ | ➖ | youtube: uploaded by the cloud workflow |
 | `discrete-math/u07-e00` | בדידה 7.0 \| איזה יום יהיה | [✅](https://youtube.com/shorts/_wMY36iP3X4) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u07-e01` | ״משותף״ כמו ״אותו דבר״? \| יחסי שקילות \| בדידה 7.1 | ⬜ | ⬜ | ⬜ |  |
 | `pilots/u90-e01` |  | [✅](https://youtube.com/shorts/wpFvwwtUKtA) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e02` |  | [✅](https://youtube.com/shorts/2-QhOdqgHtw) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e03` |  | [✅](https://youtube.com/shorts/xA9vuXoX-H0) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
