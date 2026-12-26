@@ -2347,7 +2347,20 @@
       "ready": true
     },
     "discrete-math/u06-e99-v2": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "skipped",
+          "date": "2026-12-26"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-26"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-26"
+        }
+      },
       "title": "בדידה ★ | סיכום מכפלה קרטזית ויחסים",
       "ready": true
     }
