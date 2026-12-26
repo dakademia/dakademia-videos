@@ -2480,7 +2480,25 @@
       "ready": true
     },
     "discrete-math/u07-e04": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-26",
+          "at": "2026-12-26T17:41:39Z",
+          "url": "https://youtube.com/shorts/gd0a0pyJJ8Y",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-26",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-26",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "האם {1,2} ו-{2,3} הם חלוקה של {1,2,3}? | חלוקה של קבוצה | בדידה 7.4",
       "ready": true
     }
