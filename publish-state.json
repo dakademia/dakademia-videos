@@ -2434,7 +2434,25 @@
       "ready": true
     },
     "discrete-math/u07-e02": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-26",
+          "at": "2026-12-26T15:34:25Z",
+          "url": "https://youtube.com/shorts/21T1F-vRLLM",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-26",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-26",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "האם 19 שקול ל-12 מודולו 7? | שקילות מודולו | בדידה 7.2",
       "ready": true
     }
