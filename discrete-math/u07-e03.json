@@ -1,0 +1,47 @@
+{
+  "course": "discrete-math",
+  "unit": 7,
+  "episode": 3,
+  "file": "u07-e03.mp4",
+  "url": null,
+  "keyword": "מחלקת שקילות",
+  "question": "מהי מחלקת שקילות ולמה שתי מחלקות הן שוות או זרות?",
+  "question_source": null,
+  "youtube": {
+    "title": "כמה רשימות שונות יש לשלוש גרביים? | מחלקת שקילות | בדידה 7.3 #shorts",
+    "description": "מהי מחלקת שקילות ולמה שתי מחלקות הן שוות או זרות? שלוש גרביים, שלושה פתקים. כמה רשימות שונות יש באמת?\n\nמחלקת שקילות של איבר היא קבוצת כל האיברים השקולים לו, ושתי מחלקות הן שוות או זרות.\n\nכמה רשימות שונות יש לשלוש גרביים? כתבו בתגובות מה יצא לכם.\n\n#דקדמיה #בדידה #מחלקתשקילות #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "מחלקת שקילות",
+      "מתמטיקה בדידה",
+      "יחס שקילות",
+      "נציג"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "look": {
+    "style": "object",
+    "object": "חבל כביסה כפול עם אטבי עץ, גרבי לבד צהובות וכחולה, ופתקי נייר דקים",
+    "pictures": 1087,
+    "mp4_sha256": "88def1aff9d628cf298925a1fea2120f8a7b3290abf8dc150f8d52aa2c2ff2f8"
+  },
+  "clear": {
+    "pass": true,
+    "words_sha256": "f75397d3e26e159828d596462def1ad82bde265213443fc82e40b57d9ad1ed3b",
+    "rounds": 4
+  },
+  "script_score": {
+    "total": 97.5,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
