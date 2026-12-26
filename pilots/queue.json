@@ -5,16 +5,6 @@
     "pilots/u90-e03": "a96594313875dbdc687788b72009274171bab6b0d41a4c9bb82acf00e8438185",
     "pilots/u90-e04": "44b1a7cdd0ec70122ac1f0dd1f2878e4a372ba8db195eeca51c6556fad2a6758"
   },
-  "slots": [
-    "11:30",
-    "14:30"
-  ],
-  "slots_on": {
-    "2026-12-25": [
-      "10:00",
-      "14:30"
-    ]
-  },
   "held": {
     "pilots/u90-e05": "4912963bd8599df390db5a3b9328c061597db7b103c232fae0869532e9d0736f",
     "pilots/u90-e06": "c22d96d88d0467f97a9bcae1eded0dfe861f9901388365d96e60b38434cdc5aa",
