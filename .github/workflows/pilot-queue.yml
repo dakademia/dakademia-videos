@@ -1,11 +1,12 @@
 name: Pilot queue
 
 # The upload queue. It uploads by itself, an hour apart: the course episodes in the order of discrete-math/order.json (delivered, script
-# score 95+; never jumping over an unfinished one) and the owner-approved pilot videos (pilots/queue.json), at most one pilot per slot.
+# score 95+; never jumping over an unfinished one). An owner-approved riddle ("videos" of pilots/queue.json) goes up only right after the
+# chapter it belongs to (owner 2026-12-26: course order), never at a fixed hour.
 # The owner approved each pilot with its exact title and description in chat (2026-12-25); nothing else may be added to pilots/queue.json.
 # Every guard of the normal upload stays on: 10:00-21:00 Israel, 60 minutes between uploads, the day's cap, never twice.
 # pilots/claim.json is pushed before the upload and removed after it is recorded: an upload whose end is unknown stops the queue.
-# Rules: dakademia/skills, daki-dakademia/PUBLISHING-DAKI.md, section "Pilot queue". To stop the queue: empty "videos" (disabling this workflow alone keeps the day's places reserved).
+# Rules: dakademia/skills, daki-dakademia/PUBLISHING-DAKI.md, section "Pilot queue". To hold a riddle: move it from "videos" to "held".
 
 on:
   workflow_run:                     # after every upload of an episode; a pilot upload starts the next look itself (job `next`)
@@ -27,7 +28,7 @@ permissions:
 jobs:
   # Decides without the upload group: GitHub keeps one waiting run per group and cancels an older one, so a tick with nothing to do
   # must never stand in line with a normal upload.
-  # It waits up to 200 minutes for a slot that is near. A newer run takes over from one that is still waiting.
+  # It waits up to 200 minutes for the end of the hour between two uploads. A newer run takes over from one that is still waiting.
   look:
     if: github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'workflow_dispatch' && github.event.workflow_run.head_repository.full_name == github.repository)
     concurrency:
@@ -84,12 +85,12 @@ jobs:
           done
           echo "$out" | tee -a "$GITHUB_STEP_SUMMARY"
           name=$(sed -n 's/^NAME //p' <<<"$out")
-          if [ "$DRY_RUN" = "true" ]; then     # a check looks at the first video of the queue that is not up yet, whatever the hour
+          if [ "$DRY_RUN" = "true" ]; then     # a check looks at the next video, whatever the hour
             name=$(python3 -c "
           import sys; sys.path.insert(0, 'skills/daki-dakademia/pipeline')
           import pilot_queue as q
           p = q.paths('videos'); s = q.load(p['state'])
-          print(next((n for n in q.load(p['queue'])['videos'] if q.NAME_RE.match(n) and not q.is_up(s, n)), '') or q.next_episode('videos', s)[0] or '')")
+          print(q.riddle_due('videos', s) or q.next_episode('videos', s)[0] or '')")
           fi
           if [ -n "$name" ]; then [[ "$name" =~ ^(pilots/u90|discrete-math/u[0-9]{2})-e[0-9]{2}(-v[0-9]+)?$ ]] || { echo "bad name"; exit 1; }; fi
           echo "name=$name" >> "$GITHUB_OUTPUT"
@@ -137,12 +138,12 @@ jobs:
           out=$(python3 skills/daki-dakademia/pipeline/pilot_queue.py pick --videos-dir videos) || { echo "$out"; echo "$out" >> "$GITHUB_STEP_SUMMARY"; exit 1; }
           echo "$out" | tee -a "$GITHUB_STEP_SUMMARY"
           name=$(sed -n 's/^NAME //p' <<<"$out")
-          if [ "$DRY_RUN" = "true" ]; then     # a check looks at the first video of the queue that is not up yet, whatever the hour
+          if [ "$DRY_RUN" = "true" ]; then     # a check looks at the next video, whatever the hour
             name=$(python3 -c "
           import sys; sys.path.insert(0, 'skills/daki-dakademia/pipeline')
           import pilot_queue as q
           p = q.paths('videos'); s = q.load(p['state'])
-          print(next((n for n in q.load(p['queue'])['videos'] if q.NAME_RE.match(n) and not q.is_up(s, n)), '') or q.next_episode('videos', s)[0] or '')")
+          print(q.riddle_due('videos', s) or q.next_episode('videos', s)[0] or '')")
           fi
           if [ -n "$name" ]; then [[ "$name" =~ ^(pilots/u90|discrete-math/u[0-9]{2})-e[0-9]{2}(-v[0-9]+)?$ ]] || { echo "bad name"; exit 1; }; fi
           echo "name=$name" >> "$GITHUB_OUTPUT"
@@ -231,7 +232,7 @@ jobs:
           done
           exit 1
 
-  # A pilot went up and was recorded: start the look for the next slot of today, so the queue does not depend on GitHub's clock.
+  # A pilot went up and was recorded: start the next look, so the queue does not depend on GitHub's clock.
   next:
     needs: pilot
     if: needs.pilot.outputs.up == 'true'
