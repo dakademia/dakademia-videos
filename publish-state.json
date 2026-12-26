@@ -2349,8 +2349,11 @@
     "discrete-math/u06-e99-v2": {
       "platforms": {
         "youtube": {
-          "status": "skipped",
-          "date": "2026-12-26"
+          "status": "uploaded",
+          "date": "2026-12-26",
+          "at": "2026-12-26T11:14:52Z",
+          "url": "https://youtube.com/shorts/h--ChmKDfgw",
+          "note": "uploaded by the cloud workflow"
         },
         "instagram": {
           "status": "skipped",
