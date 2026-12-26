@@ -1,0 +1,47 @@
+{
+  "course": "discrete-math",
+  "unit": 7,
+  "episode": 4,
+  "file": "u07-e04.mp4",
+  "url": null,
+  "keyword": "חלוקה של קבוצה",
+  "question": "מתי אוסף של תאים הוא חלוקה של קבוצה?",
+  "question_source": null,
+  "youtube": {
+    "title": "האם {1,2} ו-{2,3} הם חלוקה של {1,2,3}? | חלוקה של קבוצה | בדידה 7.4 #shorts",
+    "description": "מתי אוסף של תאים הוא חלוקה של קבוצה? יש פה מלכודת, וכדאי לחשוב לפני שעונים.\n\nבסרטון רואים מה זו חלוקה של קבוצה לתאים, ואיך בודקים שכל איבר נמצא בתא אחד בדיוק.\n\nהאם {1,2} ו-{2,3} הם חלוקה של {1,2,3}? כתבו בתגובות מה יצא לכם.\n\n#דקדמיה #בדידה #חלוקהשלקבוצה #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "חלוקה של קבוצה",
+      "מתמטיקה בדידה",
+      "תאים זרים",
+      "קבוצות"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "look": {
+    "style": "object",
+    "object": "רכבת צעצוע מעץ עם שני קרונות שטוחים סגול וצהוב ושלושה נוסעי עץ ממוספרים",
+    "pictures": 817,
+    "mp4_sha256": "f312ef83559a52e5fb7b99e259cf2a6ae20057db19cc028ca51648c83df39ab3"
+  },
+  "clear": {
+    "pass": true,
+    "words_sha256": "c8dca844a71ee358c7b42d8c9fac0d6fec299b21fda94d9b522347e21dadb7bf",
+    "rounds": 2
+  },
+  "script_score": {
+    "total": 98.5,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
