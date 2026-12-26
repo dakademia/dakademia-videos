@@ -2366,6 +2366,28 @@
       },
       "title": "בדידה ★ | סיכום מכפלה קרטזית ויחסים",
       "ready": true
+    },
+    "pilots/u90-e04": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-26",
+          "at": "2026-12-26T12:31:00Z",
+          "url": "https://youtube.com/shorts/9tJ9BHLpQVc",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-26",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-26",
+          "note": "not published by the cloud workflow"
+        }
+      },
+      "ready": true
     }
   }
 }
