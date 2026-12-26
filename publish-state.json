@@ -2415,8 +2415,11 @@
     "discrete-math/u07-e01": {
       "platforms": {
         "youtube": {
-          "status": "skipped",
-          "date": "2026-12-26"
+          "status": "uploaded",
+          "date": "2026-12-26",
+          "at": "2026-12-26T14:33:04Z",
+          "url": "https://youtube.com/shorts/x-R906RsylE",
+          "note": "uploaded by the cloud workflow"
         },
         "instagram": {
           "status": "skipped",
