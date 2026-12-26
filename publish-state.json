@@ -2503,7 +2503,25 @@
       "ready": true
     },
     "discrete-math/u07-e05": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-26",
+          "at": "2026-12-26T18:43:19Z",
+          "url": "https://youtube.com/shorts/Wa3SrCmCOdM",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-26",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-26",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "עיר וחודש: יחסים שונים? | יחס שקילות וחלוקה | בדידה 7.5",
       "ready": true
     }
