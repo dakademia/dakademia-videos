@@ -123,6 +123,7 @@
 | `discrete-math/u07-e00` | בדידה 7.0 \| איזה יום יהיה | [✅](https://youtube.com/shorts/_wMY36iP3X4) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u07-e01` | ״משותף״ כמו ״אותו דבר״? \| יחסי שקילות \| בדידה 7.1 | [✅](https://youtube.com/shorts/x-R906RsylE) | ➖ | ➖ | youtube: uploaded by the cloud workflow |
 | `discrete-math/u07-e02` | האם 19 שקול ל-12 מודולו 7? \| שקילות מודולו \| בדידה 7.2 | [✅](https://youtube.com/shorts/21T1F-vRLLM) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u07-e03` | כמה רשימות שונות יש לשלוש גרביים? \| מחלקת שקילות \| בדידה 7.3 | ⬜ | ⬜ | ⬜ |  |
 | `pilots/u90-e01` |  | [✅](https://youtube.com/shorts/wpFvwwtUKtA) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e02` |  | [✅](https://youtube.com/shorts/2-QhOdqgHtw) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e03` |  | [✅](https://youtube.com/shorts/xA9vuXoX-H0) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
