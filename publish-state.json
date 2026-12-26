@@ -2388,6 +2388,11 @@
         }
       },
       "ready": true
+    },
+    "discrete-math/u07-e00": {
+      "platforms": {},
+      "title": "בדידה 7.0 | איזה יום יהיה",
+      "ready": true
     }
   }
 }
