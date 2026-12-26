@@ -1,0 +1,48 @@
+{
+  "course": "discrete-math",
+  "unit": 7,
+  "episode": 1,
+  "file": "u07-e01.mp4",
+  "url": null,
+  "keyword": "יחס שקילות",
+  "question": "מתי יחס הוא יחס שקילות?",
+  "question_source": null,
+  "youtube": {
+    "title": "״משותף״ כמו ״אותו דבר״? | יחסי שקילות | בדידה 7.1 #shorts",
+    "description": "מתי יחס הוא יחס שקילות? יש פה מלכודת, וכדאי לחשוב לפני שעונים.\n\nבסרטון רואים מה זה יחס שקילות: שלוש תכונות יחד, רפלקסיבי, סימטרי וטרנזיטיבי, ולמה שתיים לא מספיקות.\n\n״משותף״ כמו ״אותו דבר״? כתבו בתגובות מה יצא לכם.\n\n#דקדמיה #בדידה #יחסשקילות #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "יחס שקילות",
+      "מתמטיקה בדידה",
+      "יחסי שקילות",
+      "יחסים",
+      "רפלקסיבי סימטרי טרנזיטיבי"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "look": {
+    "style": "object",
+    "object": "מגדל מחברות עבות בכריכת בד כחולה וחרדל, שמושכים ממנו את המחברות האמצעיות והעליונה נופלת על התחתונה",
+    "pictures": 668,
+    "mp4_sha256": "2e06cfb97c818f9d95a1325a36b0f21765303327e7511149c36b9e0606a5eac4"
+  },
+  "clear": {
+    "pass": true,
+    "words_sha256": "a6e2103db8ca47165b4cef1b6255c265f7fe1eacf71cb1675605ac0e460c5946",
+    "rounds": 2
+  },
+  "script_score": {
+    "total": 96.0,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
