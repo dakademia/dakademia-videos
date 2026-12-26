@@ -2413,7 +2413,20 @@
       "ready": true
     },
     "discrete-math/u07-e01": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "skipped",
+          "date": "2026-12-26"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-26"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-26"
+        }
+      },
       "title": "״משותף״ כמו ״אותו דבר״? | יחסי שקילות | בדידה 7.1",
       "ready": true
     }

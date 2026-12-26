@@ -3,7 +3,7 @@
   "unit": 7,
   "episode": 1,
   "file": "u07-e01.mp4",
-  "url": null,
+  "url": "https://raw.githubusercontent.com/dakademia/dakademia-videos/8ca729d8f521d4b0233120fd6ac830a3b7bc47ca/discrete-math/u07-e01.mp4",
   "keyword": "יחס שקילות",
   "question": "מתי יחס הוא יחס שקילות?",
   "question_source": null,
@@ -24,7 +24,7 @@
   "tiktok": null,
   "published_at": null,
   "published": {
-    "youtube": "pending",
+    "youtube": "skipped",
     "instagram": "skipped",
     "tiktok": "skipped"
   },
