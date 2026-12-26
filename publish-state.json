@@ -2457,7 +2457,25 @@
       "ready": true
     },
     "discrete-math/u07-e03": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-26",
+          "at": "2026-12-26T16:40:19Z",
+          "url": "https://youtube.com/shorts/-pvDdqeXaew",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-26",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-26",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "כמה רשימות שונות יש לשלוש גרביים? | מחלקת שקילות | בדידה 7.3",
       "ready": true
     }
