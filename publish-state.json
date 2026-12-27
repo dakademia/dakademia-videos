@@ -2652,7 +2652,25 @@
       "ready": true
     },
     "discrete-math/u07-e12": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-27",
+          "at": "2026-12-27T16:36:54Z",
+          "url": "https://youtube.com/shorts/BPGMLbAG3BM",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-27",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-27",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "שלושה קורסים: מי האיבר הראשון? | איבר ראשון | בדידה 7.12",
       "ready": true
     }
