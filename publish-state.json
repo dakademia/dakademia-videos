@@ -2629,7 +2629,25 @@
       "ready": true
     },
     "discrete-math/u07-e11": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-27",
+          "at": "2026-12-27T15:36:02Z",
+          "url": "https://youtube.com/shorts/FQfILth6fyI",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-27",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-27",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "צריך קו בין 2 ל-12 בדיאגרמת האסה? | דיאגרמת האסה | בדידה 7.11",
       "ready": true
     }
