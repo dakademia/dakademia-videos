@@ -2531,7 +2531,25 @@
       "ready": true
     },
     "discrete-math/u07-e06": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-27",
+          "at": "2026-12-27T08:15:41Z",
+          "url": "https://youtube.com/shorts/KmEwIkhVA2o",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-27",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-27",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "כמה איברים יש בקבוצת המנה? | קבוצת מנה | בדידה 7.6",
       "ready": true
     }
