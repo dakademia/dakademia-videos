@@ -1,0 +1,3 @@
+# GitHub Pages serves only the unit summary sheets (sheets/), the legal texts and the README. Without this the site also took in every video
+# (more than 4 GB), and one "{{" in a script stopped it on 2026-12-26.
+exclude: [discrete-math, pilots, work, archive, production, test, tools, publish-state.json, PUBLISH-STATE.md, upload-cap-override.json, tiktok-token.enc]

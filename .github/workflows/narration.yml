@@ -44,11 +44,15 @@ jobs:
         run: |
           echo "$VIDEO" | grep -Eq '^[A-Za-z0-9._-]+$' || { echo "bad video name"; exit 1; }
 
-      - name: Check out videos repo (dev)
+      - name: Check out this video's work folder (dev), without the videos      # all of them are more than 4 GB, twice on the disk
         uses: actions/checkout@v4
         with:
           ref: dev
           path: videos
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /work/${{ inputs.video }}/
 
       - name: Check out skills repo (dev)
         uses: actions/checkout@v4
