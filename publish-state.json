@@ -2721,7 +2721,25 @@
       "ready": true
     },
     "discrete-math/u07-e99": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-28",
+          "at": "2026-12-28T11:06:12Z",
+          "url": "https://youtube.com/shorts/g8LjBawqin4",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-28",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-28",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "בדידה ★ | סיכום יחסי שקילות ויחסי סדר",
       "ready": true
     }
