@@ -2698,7 +2698,25 @@
       "ready": true
     },
     "discrete-math/u07-e14": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-28",
+          "at": "2026-12-28T09:16:37Z",
+          "url": "https://youtube.com/shorts/X_Qao2C7mXw",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-28",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-28",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "ישראל או הפיליפינים: מי גבוהה יותר בטבלה? | סדר לקסיקוגרפי | בדידה 7.14",
       "ready": true
     }
