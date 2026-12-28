@@ -133,7 +133,7 @@
 | `discrete-math/u07-e10` | אפשר להשוות שני צרורות מפתחות? \| סדר מלא \| בדידה 7.10 | [✅](https://youtube.com/shorts/pending) | ⬜ | ⬜ |  |
 | `discrete-math/u07-e11` | צריך קו בין 2 ל-12 בדיאגרמת האסה? \| דיאגרמת האסה \| בדידה 7.11 | [✅](https://youtube.com/shorts/FQfILth6fyI) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u07-e12` | שלושה קורסים: מי האיבר הראשון? \| איבר ראשון \| בדידה 7.12 | [✅](https://youtube.com/shorts/BPGMLbAG3BM) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u07-e13` | איזו קופסה נכנסת לתוך כל האחרות? \| איבר מינימלי \| בדידה 7.13 | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u07-e13` | איזו קופסה נכנסת לתוך כל האחרות? \| איבר מינימלי \| בדידה 7.13 | [✅](https://youtube.com/shorts/cwHL723K_10) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u07-e14` | ישראל או הפיליפינים: מי גבוהה יותר בטבלה? \| סדר לקסיקוגרפי \| בדידה 7.14 | ⬜ | ⬜ | ⬜ |  |
 | `pilots/u90-e01` |  | [✅](https://youtube.com/shorts/wpFvwwtUKtA) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e02` |  | [✅](https://youtube.com/shorts/2-QhOdqgHtw) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
