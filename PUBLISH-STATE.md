@@ -137,6 +137,7 @@
 | `discrete-math/u07-e14` | ישראל או הפיליפינים: מי גבוהה יותר בטבלה? \| סדר לקסיקוגרפי \| בדידה 7.14 | [✅](https://youtube.com/shorts/X_Qao2C7mXw) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u07-e99` | בדידה ★ \| סיכום יחסי שקילות ויחסי סדר | [✅](https://youtube.com/shorts/g8LjBawqin4) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u08-e00` | בדידה 8.0 \| אי אפשר לשחזר | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u08-e01` | שלושה חיצים בטבעת אחת: זו פונקציה? \| מהי פונקציה \| בדידה 8.1 | ⬜ | ⬜ | ⬜ |  |
 | `discrete-math/u08-e02` | ארבעה כפתורים, שלושה שכנים: מה התמונה? \| טווח ותמונה \| בדידה 8.2 | ⬜ | ⬜ | ⬜ |  |
 | `pilots/u90-e01` |  | [✅](https://youtube.com/shorts/wpFvwwtUKtA) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e02` |  | [✅](https://youtube.com/shorts/2-QhOdqgHtw) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
