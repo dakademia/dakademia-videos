@@ -138,7 +138,7 @@
 | `discrete-math/u07-e99` | בדידה ★ \| סיכום יחסי שקילות ויחסי סדר | [✅](https://youtube.com/shorts/g8LjBawqin4) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u08-e00` | בדידה 8.0 \| אי אפשר לשחזר | ⬜ | ⬜ | ⬜ |  |
 | `discrete-math/u08-e01` | שלושה חיצים בטבעת אחת: זו פונקציה? \| מהי פונקציה \| בדידה 8.1 | [✅](https://youtube.com/shorts/Q0v5SFa-Vak) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u08-e02` | ארבעה כפתורים, שלושה שכנים: מה התמונה? \| טווח ותמונה \| בדידה 8.2 | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u08-e02` | ארבעה כפתורים, שלושה שכנים: מה התמונה? \| טווח ותמונה \| בדידה 8.2 | [✅](https://youtube.com/shorts/4dTW49InZZk) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e01` |  | [✅](https://youtube.com/shorts/wpFvwwtUKtA) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e02` |  | [✅](https://youtube.com/shorts/2-QhOdqgHtw) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e03` |  | [✅](https://youtube.com/shorts/xA9vuXoX-H0) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |

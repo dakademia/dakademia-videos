@@ -2761,7 +2761,25 @@
       "ready": true
     },
     "discrete-math/u08-e02": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-29",
+          "at": "2026-12-29T12:18:06Z",
+          "url": "https://youtube.com/shorts/4dTW49InZZk",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-29",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-29",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "ארבעה כפתורים, שלושה שכנים: מה התמונה? | טווח ותמונה | בדידה 8.2",
       "ready": true
     },
