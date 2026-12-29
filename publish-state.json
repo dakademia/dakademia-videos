@@ -2618,7 +2618,25 @@
       "ready": true
     },
     "discrete-math/u07-e10": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-29",
+          "at": "2026-12-29T08:14:30Z",
+          "url": "https://youtube.com/shorts/YDM9jp0W6dQ",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2026-12-29",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2026-12-29",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "אפשר להשוות שני צרורות מפתחות? | סדר מלא | בדידה 7.10",
       "ready": true
     },
