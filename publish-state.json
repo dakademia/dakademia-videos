@@ -2807,7 +2807,25 @@
       "ready": true
     },
     "discrete-math/u08-e06": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2027-01-01",
+          "at": "2027-01-01T09:16:45Z",
+          "url": "https://youtube.com/shorts/rKR1cwhDOk4",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2027-01-01",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2027-01-01",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "כוס אחת בלי קשית: זו עדיין פונקציה על? | פונקציה על | בדידה 8.6",
       "ready": true
     },
