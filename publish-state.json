@@ -2867,7 +2867,25 @@
       "ready": true
     },
     "discrete-math/u08-e03": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2027-01-01",
+          "at": "2027-01-01T10:35:42Z",
+          "url": "https://youtube.com/shorts/QRgCP0bVhr0",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2027-01-01",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2027-01-01",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "החלפנו מקרר. מה עוד השתנה? | שוויון פונקציות | בדידה 8.3",
       "ready": true
     }
