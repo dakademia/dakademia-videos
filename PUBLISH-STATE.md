@@ -139,7 +139,7 @@
 | `discrete-math/u08-e00` | בדידה 8.0 \| אי אפשר לשחזר | ⬜ | ⬜ | ⬜ |  |
 | `discrete-math/u08-e01` | שלושה חיצים בטבעת אחת: זו פונקציה? \| מהי פונקציה \| בדידה 8.1 | [✅](https://youtube.com/shorts/Q0v5SFa-Vak) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u08-e02` | ארבעה כפתורים, שלושה שכנים: מה התמונה? \| טווח ותמונה \| בדידה 8.2 | [✅](https://youtube.com/shorts/4dTW49InZZk) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
-| `discrete-math/u08-e04` | מספר כפול עצמו נותן תשע. מה המספר? \| דמות ומקור \| בדידה 8.4 | ⬜ | ⬜ | ⬜ |  |
+| `discrete-math/u08-e04` | מספר כפול עצמו נותן תשע. מה המספר? \| דמות ומקור \| בדידה 8.4 | [✅](https://youtube.com/shorts/0vXGdYMxSiI) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u08-e05` | איזה מכתב יש כאן בכל תיבה? \| תמונה הפוכה \| בדידה 8.5 | ⬜ | ➖ | ➖ |  |
 | `discrete-math/u08-e06` | כוס אחת בלי קשית: זו עדיין פונקציה על? \| פונקציה על \| בדידה 8.6 | ⬜ | ⬜ | ⬜ |  |
 | `pilots/u90-e01` |  | [✅](https://youtube.com/shorts/wpFvwwtUKtA) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |

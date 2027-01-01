@@ -2812,7 +2812,25 @@
       "ready": true
     },
     "discrete-math/u08-e04": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2027-01-01",
+          "at": "2027-01-01T08:15:15Z",
+          "url": "https://youtube.com/shorts/0vXGdYMxSiI",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2027-01-01",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2027-01-01",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "מספר כפול עצמו נותן תשע. מה המספר? | דמות ומקור | בדידה 8.4",
       "ready": true
     },
