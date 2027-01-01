@@ -2817,7 +2817,16 @@
       "ready": true
     },
     "discrete-math/u08-e05": {
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "status": "skipped",
+          "date": "2027-01-01"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2027-01-01"
+        }
+      },
       "title": "איזה מכתב יש כאן בכל תיבה? | תמונה הפוכה | בדידה 8.5",
       "ready": true
     }
