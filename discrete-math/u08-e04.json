@@ -1,0 +1,49 @@
+{
+  "course": "discrete-math",
+  "unit": 8,
+  "episode": 4,
+  "file": "u08-e04.mp4",
+  "url": null,
+  "keyword": "מקור",
+  "question": "מה ההבדל בין דמות למקור של פונקציה?",
+  "question_source": null,
+  "youtube": {
+    "title": "מספר כפול עצמו נותן תשע. מה המספר? | דמות ומקור | בדידה 8.4 #shorts",
+    "description": "מה ההבדל בין דמות למקור של פונקציה? במחשבון שכופל כל מספר בעצמו רואים על הצג תשע, ושואלים מה הוקלד.\n\nבסרטון רואים מה זו דמות, מה זה מקור, וכמה מקורות יכולים להיות לאיבר בטווח של פונקציה.\n\nמספר כפול עצמו נותן תשע. מה המספר? כתבו בתגובות מה יצא לכם.\n\n#דקדמיה #בדידה #מקור #מתמטיקה #סטודנטים #לימודים #תואר #מבחנים #למידה #shorts",
+    "tags": [
+      "בדידה",
+      "מקור",
+      "מתמטיקה בדידה",
+      "דמות ומקור",
+      "פונקציה",
+      "טווח",
+      "תחום"
+    ]
+  },
+  "sheet_url": null,
+  "instagram": null,
+  "tiktok": null,
+  "published_at": null,
+  "published": {
+    "youtube": "pending",
+    "instagram": "skipped",
+    "tiktok": "skipped"
+  },
+  "look": {
+    "style": "object",
+    "object": "מחשבון שולחני כבד מאמייל אפור פחם עם סרט נייר",
+    "pictures": 581,
+    "mp4_sha256": "ff47bf30dd65f14ba3c034f3b85573e10039012c2fe6161928c1975cff7d897f"
+  },
+  "clear": {
+    "pass": true,
+    "words_sha256": "4961e7d537bf96554cf6412e8d09d4a55f138d90a219043f3238bdecbcce424e",
+    "rounds": 3
+  },
+  "script_score": {
+    "total": 96.0,
+    "pass": true,
+    "type": "lesson",
+    "rubric": ""
+  }
+}
