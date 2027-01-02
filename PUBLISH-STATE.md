@@ -147,3 +147,4 @@
 | `pilots/u90-e02` |  | [✅](https://youtube.com/shorts/2-QhOdqgHtw) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e03` |  | [✅](https://youtube.com/shorts/xA9vuXoX-H0) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e04` |  | [✅](https://youtube.com/shorts/9tJ9BHLpQVc) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `pilots/u90-e05` |  | [✅](https://youtube.com/shorts/3KWvr6TiOBg) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |

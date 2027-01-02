@@ -2888,6 +2888,28 @@
       },
       "title": "החלפנו מקרר. מה עוד השתנה? | שוויון פונקציות | בדידה 8.3",
       "ready": true
+    },
+    "pilots/u90-e05": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2027-01-02",
+          "at": "2027-01-02T10:13:46Z",
+          "url": "https://youtube.com/shorts/3KWvr6TiOBg",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2027-01-02",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2027-01-02",
+          "note": "not published by the cloud workflow"
+        }
+      },
+      "ready": true
     }
   }
 }
