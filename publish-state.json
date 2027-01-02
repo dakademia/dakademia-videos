@@ -2935,7 +2935,25 @@
       "ready": true
     },
     "discrete-math/u08-e08": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2027-01-02",
+          "at": "2027-01-02T14:40:23Z",
+          "url": "https://youtube.com/shorts/GdZ1dYBhBBU",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2027-01-02",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2027-01-02",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "אותם פתקים, ריבוע בגודל אחר? | פונקציה חח\"ע ועל | בדידה 8.8",
       "ready": true
     }
