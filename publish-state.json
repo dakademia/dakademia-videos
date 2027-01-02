@@ -2958,7 +2958,25 @@
       "ready": true
     },
     "discrete-math/u08-e09": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2027-01-02",
+          "at": "2027-01-02T15:41:50Z",
+          "url": "https://youtube.com/shorts/VVIIwWxUNos",
+          "note": "uploaded by the cloud workflow"
+        },
+        "instagram": {
+          "status": "skipped",
+          "date": "2027-01-02",
+          "note": "not published by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "date": "2027-01-02",
+          "note": "not published by the cloud workflow"
+        }
+      },
       "title": "כולם זזים כיסא. נשאר כיסא ריק? | חח״ע ועל | בדידה 8.9",
       "ready": true
     }
