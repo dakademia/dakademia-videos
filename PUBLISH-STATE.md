@@ -143,6 +143,7 @@
 | `discrete-math/u08-e04` | מספר כפול עצמו נותן תשע. מה המספר? \| דמות ומקור \| בדידה 8.4 | [✅](https://youtube.com/shorts/0vXGdYMxSiI) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `discrete-math/u08-e05` | איזה מכתב יש כאן בכל תיבה? \| תמונה הפוכה \| בדידה 8.5 | ⬜ | ➖ | ➖ |  |
 | `discrete-math/u08-e06` | כוס אחת בלי קשית: זו עדיין פונקציה על? \| פונקציה על \| בדידה 8.6 | [✅](https://youtube.com/shorts/rKR1cwhDOk4) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
+| `discrete-math/u08-e07` | שני כהן בקבוצה: מי כבש? \| פונקציה חח"ע \| בדידה 8.7 | ⬜ | ⬜ | ⬜ |  |
 | `pilots/u90-e01` |  | [✅](https://youtube.com/shorts/wpFvwwtUKtA) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e02` |  | [✅](https://youtube.com/shorts/2-QhOdqgHtw) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
 | `pilots/u90-e03` |  | [✅](https://youtube.com/shorts/xA9vuXoX-H0) | ➖ | ➖ | youtube: uploaded by the cloud workflow; instagram: not published by the cloud workflow; tiktok: not published by the cloud workflow |
