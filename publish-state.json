@@ -2910,6 +2910,11 @@
         }
       },
       "ready": true
+    },
+    "discrete-math/u08-e07": {
+      "platforms": {},
+      "title": "שני כהן בקבוצה: מי כבש? | פונקציה חח\"ע | בדידה 8.7",
+      "ready": true
     }
   }
 }
